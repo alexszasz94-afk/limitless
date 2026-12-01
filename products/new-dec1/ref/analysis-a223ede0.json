@@ -1,0 +1,43 @@
+{
+ "id": "a223ede0-2b5b-4f06-b4f9-d2a7afa11c94",
+ "source": "instagram @pufflypens DgYbnqXOFFU (30 nov 2026, 777 likes, 373 comments)",
+ "duration": 13.21,
+ "cuts_ffmpeg": [
+  4.0,
+  6.567,
+  7.567,
+  9.817,
+  11.583
+ ],
+ "on_screen_text": [
+  "0-11.58: DON'T show this to a parent with kids that DRAW 🎨 (top)",
+  "11.58-end: Comment “Draw” if you want one! 💕"
+ ],
+ "product": "Puffly Pens: box of 12 puffy markers (light-blue box, snowman + Christmas tree, 'Draw Heat Puff!'); you draw/colour on paper, blow a hair dryer on it and the ink puffs up into soft 3D foam.",
+ "scenes": [
+  {
+   "t": "0-4.0",
+   "action": "POV in Target: shoppers (bearded man in beanie, blonde woman in green, brunette in grey) grab boxes from a cardboard pallet display; POV hand grabs a box, holds it to camera"
+  },
+  {
+   "t": "4.0-6.57",
+   "action": "kitchen island, Christmas tree behind: woman (red nails) slides the pen tray out, picks a pink pen, uncaps it"
+  },
+  {
+   "t": "6.57-7.57",
+   "action": "boy in blue sweater colours a car drawing at a wooden dining table"
+  },
+  {
+   "t": "7.57-9.82",
+   "action": "top-down: adult hand blows white hair dryer over the car, ink puffs up"
+  },
+  {
+   "t": "9.82-11.58",
+   "action": "child in Christmas sweater, adult blows dryer on a unicorn, it puffs up"
+  },
+  {
+   "t": "11.58-13.21",
+   "action": "top-down: puffed Santa, child's finger presses the squishy beard"
+  }
+ ]
+}

@@ -15,3 +15,6 @@ Analiza Higgsfield ref: `ref/analysis-a223ede0.json`.
 Fundaluri noi (nano banana pro): magazin tip warehouse 54d65f27 (`bg/store.png`), bucătărie 1 ed58dfc0 (`bg/kitchen.png`), sufragerie cu șemineu e8a4dc5b (`bg/dining.png`). Personaje: character-46/47/48.
 Run 1 (98 credite/video): g1 5c8a7a18 (TEXTUL a rămas), g2 998f2bd4 (scenele de la masă neschimbate), g3 4fe5e3d3 (lipsește raftul, scene amestecate), g4 7d906800 (mașina desenată goală, doar contur) → toate refăcute.
 Run 2: g1 19f37b20, g2 cd7662e0, g3 e94e9566, g4 b4f2ed48.
+Run 2 rezultate: g1 19f37b20 (text ȘTERS, magazin+oameni noi; bucătăria/sufrageria au rămas originale) → FINAL v1; g2 cd7662e0 (totul schimbat, dar textul a rămas pe hook) → îmbinat: hook 0–3.375 din run1 (fără text) + 3.375→ din run2 = FINAL v2; g4 b4f2ed48 (totul bun, text șters, mașina colorată) → FINAL v4; g3 e94e9566 (scene corecte, dar textul a rămas tot videoul) → refăcut a 3-a oară.
+LECȚIE: Genjutsu șterge textul doar uneori (2 din 4 la run 2); îmbinarea la tăieturi între rulări salvează videoul.
+Montaj (`out/montage.sh`): Genjutsu 720p → 1080x1920, textul lor cu emoji noi (`out/c*.png`, ✨ se vedea slab → 🎄), schimbarea textului pe tăietura cu Moș Crăciun, sunetul originalului. FINAL: `out/puffy-v1.mp4`, `out/puffy-v2.mp4`, `out/puffy-v4.mp4`.

@@ -22,3 +22,7 @@ Run 3: g3 25287226 (text șters, raft, ordine corectă, unicorn; doar ultimele 1
 ## ref5 — DgYpwDHz-IM (@pufflypens, 1 dec, 10.694 like / 872 comentarii — cel mai tare): angajat Walmart cu vestă albastră lângă paletul cu cutii, mame iau cutii; același B-roll. Text: „Walmart X Girl moms 😱” → „Jk we sell them 💕”. Video Higgsfield 0536370a. Genjutsu: 48d9514e-2cb8-4e53-9b74-9629790e2025.
 - ref5 Genjutsu 48d9514e: hook + bucătărie perfecte (text șters), dar de la 6.5 s a scris „Jk we sell them” în mijlocul cadrului → îmbinat: g5 0–6.5 + B-roll-ul din g4-run2 de la 7.25 (aceeași filmare, fără text, sufragerie nouă) = FINAL `out/puffy-v5.mp4` (12.9 s). Text: „Walmart X Girl moms 🤭” → „Jk we sell them 🎁”.
 LECȚIE: Genjutsu poate muta textul în alt loc în loc să-l șteargă; B-roll-ul comun al reelurilor se poate refolosi între videouri prin îmbinare la tăietură.
+
+## 4K Topaz (Szasz: „dă-le upscale cu Topaz la 4K”)
+Topaz video 2160p 9:16 pe montajele finale (cu text și muzică): v1 8290e03a, v2 b67cbf68, v3 d327b664, v4 55e49ef5, v5 c09906a6 → `out/puffy-vN-4k.mp4` (2160x3840, 30 fps, sunetul păstrat, 66–89 MB).
+Descrieri Facebook: în chat (1 dec), cuvânt-cheie „DRAW”.

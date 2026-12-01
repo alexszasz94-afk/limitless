@@ -18,3 +18,14 @@ Metoda (Szasz): copiem reelul întreg cu Genjutsu motion control 720p; personaj 
 | Video v1 | out/ | job `4e2aa49e-1585-4111-81fd-5fe06e993f04` |
 
 De știut: catarama curelei din referințe e dreptunghiulară, în original e mică și rotundă (de verificat în video).
+
+## Roșu și negru (pornite 1 dec, 23:47 UTC)
+| Ce | Roșu `DfOlCDixinb` | Negru `DgUZ4jLCP6g` |
+|---|---|---|
+| Reel (media) | `3904b862-9dbc-46ba-b790-6457e037b325` | `354bbd6e-f4af-4abb-871b-a1152bc45f49` |
+| Personaj | 22 → `6273967a-05fa-4471-aa3a-ea94398a58ad` | 30 → `3a8041eb-e6ee-4f79-bd97-f923eece6300` |
+| Fundal 4K (job) | `b3e30847-4eea-4312-a5e0-d4a041a94caf` | `e08cf0cc-63f8-4d19-965f-684ada0ad547` |
+| Costum față / gluga sus / pungă (job) | `5c0ca171…` / `b6395228…` / `efc412bb…` | `65d1af5f…` / `25f3dfda…` / `82ccc255…` |
+| Video Genjutsu 720p (job) | `26796f7c-4c07-4847-81c4-0728a27e7445` | `9cf0c899-d48a-4e70-8685-d4a8e0fc98c1` |
+
+Turcoaz v1: cost real 139,5 credite. Lecție: Genjutsu sare peste un prim cadru sub ~0,5 s → se reface în ffmpeg (lessons `l16`).

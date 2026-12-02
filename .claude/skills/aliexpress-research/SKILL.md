@@ -44,6 +44,14 @@ Reguli de la Szasz (25 nov 2026, seara):
 - Szasz (26 nov): topul se face **fără produse de Crăciun** (și fără alte sărbători). Pe board există filtrul „Not Christmas”.
 - Pentru femei 35+ au ieșit cel mai bine: piese memoriale (cardinal, animale), amintiri personalizate, cozy, grădină și păsări.
 
+Învățat la runda 7 (2 dec 2026) — CEREREA DOVEDITĂ (Meta ads + TikTok Shop):
+- Ce se poate citi de aici: AliExpress (comenzi, rating), Temu și Made-in-China (doar prețuri, fără vânzări). NU se pot citi: Alibaba, 1688, DHgate, CJ Dropshipping, Amazon, Shein, Etsy, Meta Ad Library (captcha, 403 sau pagini goale).
+- Pentru cerere se citesc paginile publice ale uneltelor de urmărit: `eachspy.com/dropshipping-ads/` (reclame active în Meta Ad Library, cu număr de reclame pe produs), blogul FastMoss (`fastmoss.com/blog/...`: bucăți vândute pe TikTok Shop SUA, pe săptămână / produse noi / Black Friday), `trendtrack.io` (reach și zile de rulare), `sellthetrend.com` (doar venit estimat). Niciuna nu dă vârsta cumpărătorilor.
+- Metoda bună: întâi iei tipurile de produs cu cifre de acolo, apoi le cauți țintit pe AliExpress (`?SortType=total_tranpro_desc`) ca să vezi prețul de furnizor și comenzile. Diferența dintre prețul din reclamă și cel de furnizor arată marja (ex.: șal încălzit 89,99 $ în reclame vs. 15–24 $ la furnizor).
+- Pe categoriile generale de modă, AliExpress arată doar marfă veche și foarte ieftină (0,33–8 $); nu se caută așa.
+- Haine și încălțăminte = mărimi și retururi; pe board vin după produsele fără mărimi. Verifică poza: modelele foarte tinere și siglele de brand din poză scot produsul (ex. un set de trening cu 10.000+ comenzi a fost scos pentru asta).
+- Mai multe chaturi împing pe aceeași ramură: înainte de push, `git pull --rebase`.
+
 ## 1. Semințe de căutare (15–25 de căutări, în engleză)
 Pornește de la **emoție**, nu de la categorie. Câte 2–4 căutări pe fiecare:
 

@@ -1,0 +1,16 @@
+# B-roll Puffly Pens — analiză cadru cu cadru (ref DgYbnqXOFFU, 4.0–13.2 s → 0–9.2 s în clip)
+| t (clip) | cadru | ce se întâmplă exact |
+|---|---|---|
+| 0–2.57 | 3/4 peste insulă de bucătărie (marmură albă, dulapuri albe cu ghirlandă și luminițe, brad aprins în dreapta-spate, lustră), cană de cacao stânga, castron cu clementine + lumânare + crenguță de brad | cutia albastră deschis „Puffly Pens” (12 markere colorate vizibile prin fereastră, om de zăpadă stânga-jos, brăduț dreapta) stă oblic jos-stânga; mâna dreaptă a femeii (unghii roșu închis, inel auriu, mânecă crem) apasă cutia și trage tava cu markere spre dreapta afară din cutie; apoi ia un marker roz și scoate capacul roz spre cameră (prim-plan) |
+| 2.57–3.57 | peste umăr, masă de lemn închis, scaune tapițate, fereastră, consolă cu poză și ghirlandă | băiat (păr castaniu, pulover bleumarin) colorează cu marker roșu conturul unei mașinuțe pe foaie albă; pe masă cutia, farfurie cu fursecuri decorate, bol cu globuri roșii/aurii, markere împrăștiate |
+| 3.57–5.82 | aproape de sus | mașina colorată roșu cu roți gri; mâinile copilului țin foaia stânga/dreapta; mâna femeii ține un uscător de păr alb, mic, deasupra și suflă; cerneala se umflă în relief 3D lucios |
+| 5.82–7.58 | 3/4, masa de lemn | alt copil (pulover tricotat de Crăciun crem cu roșu/verde) ține foaia; cap de unicorn colorat (față roz, coamă mov-albastră, corn auriu); uscătorul din lateral, coama se umflă |
+| 7.58–9.2 | de sus | Moș Crăciun complet umflat (căciulă roșie, barbă albă pufoasă, față piersicie, nas roz); degetul arătător al copilului (pulover verde închis) apasă barba moale de 2 ori |
+Text ars: sus „DON'T show this…” (0–7.58), apoi „Comment “Draw” if you want one! 💕” (7.58–9.2).
+
+## 3 B-roll-uri noi (2 dec, Szasz): camere noi de Crăciun + alte desene, Seedance 2.5 video_edit 720p, input = acest clip (media 1f26d135), 78 credite/video
+| # | cameră (ref) | desene (mașină → / unicorn → / Moș →) | job |
+|---|---|---|---|
+| B1 | fermă, carouri roșii, grinzi (0b7e015b, room1-farmhouse.png) | brad / om de zăpadă / omuleț de turtă dulce | 100bfcec-e668-460e-98c7-a626aaa0dcdc |
+| B2 | scandinavă, ninsoare (16cfe272, room2-scandi.png) | ren / baston de bomboană / ciorap de Crăciun | 34cc7c69-0026-4780-892d-2d716aea5931 |
+| B3 | elegantă, bleumarin + verde (84c20f5c, room3-navy.png) | cadou cu fundă / căsuță de turtă dulce / pinguin cu căciulă | f89a1463-05cd-4087-aa89-b7ca91f228d2 |

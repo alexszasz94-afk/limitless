@@ -6,3 +6,4 @@ start-*.png
 *.mp4
 !*-FINAL*.mp4
 nat-*.png
+*.wav

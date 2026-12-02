@@ -23,3 +23,13 @@ Motiv: desenele din runda 1 sunt bune; se schimbă doar ce a picat.
 - Verificare runda 2: B2 OK (sufragerie scandinavă), B3 OK (text șters). B1 a picat din nou (scaune crem, comodă gri, poză) → runda 3 job 713e40f8 pe f404a9e2, cu fundalul descris obiect cu obiect (ce se scoate → ce se pune).
 - Lecție: „schimbă doar camera” nu ajunge; trebuie numit fiecare obiect din original și cu ce se înlocuiește.
 - Runda 3 B1 (713e40f8): OK — fundal fermă cu brad/ciorapi în toate cadrele de la masă; desene neschimbate. Masa a rămas lemn închis (acceptabil).
+
+## Runda 4 (2 dec) — feedback Szasz: ultimul cadru mai umflat + analiza mea
+- Găsit la analiză: desenul din ultimul cadru prea plat la toate 3 (turtă dulce cel mai plat); B3 are încă scaunele crem tapițate ale lor (camera noastră are catifea verde); B1 masa lemn închis (minor, rămâne).
+- Joburi: B1 0ecc4c45 (pe 713e40f8), B2 fa747567 (pe 890f16fc), B3 ccb36be7 (pe 6cd8024a + room3).
+- Plan: din rezultat iau DOAR segmentele reparate (ultimul cadru; la B3 și cadrele de masă) și le lipesc la tăieturile exacte în finalul bun.
+- B2 r4 (fa747567) RESPINS: a transformat toate desenele în ciorapi, a pierdut steaua. LECȚIE: la video_edit pe tot clipul, o schimbare cerută pe un cadru se întinde pe tot. → editez DOAR segmentul tăiat.
+- B3 r4 (ccb36be7) OK pentru scaune verzi (catifea) + desene intacte → devine baza B3; pinguinul tot plat.
+- Segmente ultimul cadru, încetinite 2x (~3s), editate separat: B1 1cd0626f (media 4d66a8e5), B2 8b9ffa5a (192246ba), B3 a3acd451 (070abcee). Se accelerează 2x și se lipesc la tăieturi: B1 7.5, B2 7.5417, B3 7.4167.
+- B1 r4 (0ecc4c45) RESPINS: toate desenele au devenit turtă dulce (aceeași propagare).
+- FINAL r4: B1 = r3 0–7.5 + ultimul cadru editat (1cd0626f) accelerat; B2 = r3 0–7.5417 + 8b9ffa5a; B3 = ccb36be7 (scaune verzi) 0–7.4167 + a3acd451. Verificat cadru cu cadru: desene intacte, finaluri umflate, degetul apasă în spumă.

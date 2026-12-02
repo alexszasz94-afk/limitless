@@ -14,3 +14,11 @@ Text ars: sus „DON'T show this…” (0–7.58), apoi „Comment “Draw” if
 | B1 | fermă, carouri roșii, grinzi (0b7e015b, room1-farmhouse.png) | brad / om de zăpadă / omuleț de turtă dulce | 100bfcec-e668-460e-98c7-a626aaa0dcdc |
 | B2 | scandinavă, ninsoare (16cfe272, room2-scandi.png) | ren / baston de bomboană / ciorap de Crăciun | 34cc7c69-0026-4780-892d-2d716aea5931 |
 | B3 | elegantă, bleumarin + verde (84c20f5c, room3-navy.png) | cadou cu fundă / căsuță de turtă dulce / pinguin cu căciulă | f89a1463-05cd-4087-aa89-b7ca91f228d2 |
+
+## Runda 2 (2 dec) — a doua trecere pe videourile din runda 1
+- B1: input 100bfcec + room1 → job f404a9e2 (doar sufrageria 2.5s→final)
+- B2: input 34cc7c69 + room2 → job 890f16fc (doar sufrageria 2.5s→final)
+- B3: input f89a1463 → job 6cd8024a (doar ștergerea textului „Comment Draw…” 7.3s→final)
+Motiv: desenele din runda 1 sunt bune; se schimbă doar ce a picat.
+- Verificare runda 2: B2 OK (sufragerie scandinavă), B3 OK (text șters). B1 a picat din nou (scaune crem, comodă gri, poză) → runda 3 job 713e40f8 pe f404a9e2, cu fundalul descris obiect cu obiect (ce se scoate → ce se pune).
+- Lecție: „schimbă doar camera” nu ajunge; trebuie numit fiecare obiect din original și cu ce se înlocuiește.

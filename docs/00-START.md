@@ -23,6 +23,7 @@ Fișier scurt, ca un chat nou să nu se blocheze citind tot. Nimic nu s-a șters
 - Proiectul `seedance-method/`: Seedance 2.5 PERMIS; dacă dă `ip_detected` (Grinch, Snoopy) → Kling 4.0 `video-edit`.
 - Imagini DOAR **Nano Banana Pro** (`nano_banana_pro`, 9:16, 4k) — regula 7 nov (înainte GPT Image 2.6 / 2.5).
 - **Fundaluri MEREU 4K cu GPT Image 2.6** (`gpt_image_2_6`) — regula 1 dec.
+- **Muzica la montaj: același volum tot videoul** (fără `music_duck`; `music_start` = intrarea refrenului) — regula 2 dec.
 
 **Înainte de orice generare**
 0. **Niciun credit fără „da” explicit al lui Szasz** la suma + unealta spuse în același mesaj (regula 27 nov). „Upscale” = Topaz, nu finalizare Seedance.
@@ -42,7 +43,7 @@ Fișier scurt, ca un chat nou să nu se blocheze citind tot. Nimic nu s-a șters
 - Cadrele bune din variante diferite se pot îmbina exact la tăieturi (ffmpeg), fără credite în plus.
 
 **Montaj halate**
-- Ordinea: hook → B-roll (îmbracă → săculeți → cozy) → conector → telecomandă. Textul de pe ecran = al originalului, sus, același tot videoul. Muzică de Crăciun în rotație, încet sub hook, drop la tăietura hook → B-roll.
+- Ordinea: hook → B-roll (îmbracă → săculeți → cozy) → conector → telecomandă. Textul de pe ecran = al originalului, sus, același tot videoul. Muzică de Crăciun în rotație, la ACELAȘI volum tot videoul (regula 2 dec; înainte: încet sub hook, drop la tăietură).
 
 **Lucru**
 - Vorbesc cu Szasz în română, simplu. Text de marketing și UI în engleză.

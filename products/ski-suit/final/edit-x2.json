@@ -2,9 +2,31 @@
   "out": "output/ski-turquoise/ski-turquoise-xmas2-FINAL.mp4",
   "fps": 30,
   "segments": [
-    {"file": "../products/ski-suit/out/ski-turquoise-x2.mp4", "start": 0, "end": 0.5, "audio": false},
-    {"file": "../products/ski-suit/out/ski-turquoise-x2.mp4", "start": 0.5, "end": 17.79, "audio": false}
+    {
+      "file": "../products/ski-suit/out/ski-turquoise-x2.mp4",
+      "start": 0,
+      "end": 0.5,
+      "audio": false
+    },
+    {
+      "file": "../products/ski-suit/out/ski-turquoise-x2.mp4",
+      "start": 0.5,
+      "end": 17.79,
+      "audio": false
+    }
   ],
-  "texts": [{"segs": [0, -1], "text": "I poured water on it.\nWatch what happens 💧", "size": 72, "y": 0.1}],
-  "music": "music/xmas/wham-last-christmas.mp3", "music_start": 0, "music_duck": 0.5
+  "texts": [
+    {
+      "segs": [
+        0,
+        -1
+      ],
+      "text": "I poured water on it.\nWatch what happens 💧",
+      "size": 72,
+      "y": 0.1
+    }
+  ],
+  "music": "music/xmas/wham-last-christmas.mp3",
+  "music_start": 0,
+  "music_vol": 1.0
 }

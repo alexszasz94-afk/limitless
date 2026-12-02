@@ -22,3 +22,4 @@ Text ars: sus „DON'T show this…” (0–7.58), apoi „Comment “Draw” if
 Motiv: desenele din runda 1 sunt bune; se schimbă doar ce a picat.
 - Verificare runda 2: B2 OK (sufragerie scandinavă), B3 OK (text șters). B1 a picat din nou (scaune crem, comodă gri, poză) → runda 3 job 713e40f8 pe f404a9e2, cu fundalul descris obiect cu obiect (ce se scoate → ce se pune).
 - Lecție: „schimbă doar camera” nu ajunge; trebuie numit fiecare obiect din original și cu ce se înlocuiește.
+- Runda 3 B1 (713e40f8): OK — fundal fermă cu brad/ciorapi în toate cadrele de la masă; desene neschimbate. Masa a rămas lemn închis (acceptabil).

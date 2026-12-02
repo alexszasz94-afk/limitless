@@ -29,3 +29,9 @@ De știut: catarama curelei din referințe e dreptunghiulară, în original e mi
 | Video Genjutsu 720p (job) | `26796f7c-4c07-4847-81c4-0728a27e7445` | `9cf0c899-d48a-4e70-8685-d4a8e0fc98c1` |
 
 Turcoaz v1: cost real 139,5 credite. Lecție: Genjutsu sare peste un prim cadru sub ~0,5 s → se reface în ffmpeg (lessons `l16`).
+
+## Turcoaz v2 / v3 (2 dec)
+Montaj (același la v2 și v3), din clipul brut + ultimul cadru generat separat:
+`[hook = brut 15,417–16,542 accelerat 2,41x] + [brut 0–15,333] + [ultimul cadru accelerat 2,3x, ținut la 2,05 s]`, sunet = reelul original.
+- v2: brut job `07b79950…`, ultimul cadru `517286d4…`, fundal `refs/bg-terrace-v2.jpg` (aproape identic — respins: „trebe diferit”).
+- v3: brut job `0551500f-682e-4749-81e5-e46f84d68852`, ultimul cadru `39aa7640-818d-4e05-b4de-96a7b0086dc3`, fundal `refs/bg-terrace-v3-A.jpg` (job `c746e63f…`), cadre-cheie apă job `de452d06…` / `3c7d684b…`, costum față v2 job `88294d99…`.

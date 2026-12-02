@@ -52,6 +52,8 @@ Reguli de la Szasz (25 nov 2026, seara):
 - Haine și încălțăminte = mărimi și retururi; pe board vin după produsele fără mărimi. Verifică poza: modelele foarte tinere și siglele de brand din poză scot produsul (ex. un set de trening cu 10.000+ comenzi a fost scos pentru asta).
 - Mai multe chaturi împing pe aceeași ramură: înainte de push, `git pull --rebase`.
 
+**REGULA „CEVA UNIC” (2 dec 2026, Szasz): „trebuie mereu ceva unic ca să fie viral”.** La fiecare produs scrii care e elementul unic care se vede în video (funcție ascunsă, transformare, iluzie, ceva ce varianta obișnuită nu are). Fără el, produsul nu intră în top, oricâtă cerere ar avea. La haine: caută piese cu un „truc” (se poartă în mai multe feluri, modelator ascuns, buzunare ascunse, iluzie optică, se transformă), nu categorii generale.
+
 ## 1. Semințe de căutare (15–25 de căutări, în engleză)
 Pornește de la **emoție**, nu de la categorie. Câte 2–4 căutări pe fiecare:
 

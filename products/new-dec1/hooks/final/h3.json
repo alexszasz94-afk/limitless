@@ -1,0 +1,5 @@
+{"out": "../products/new-dec1/hooks/final/h3-FINAL-720.mp4", "fps": 30,
+ "segments": [{"file": "/home/user/limitless/products/new-dec1/hooks/final/h3-hook.mp4", "start": 0, "end": 2.9167},
+              {"file": "/home/user/limitless/products/new-dec1/broll/broll-3-720p.mp4", "start": 0, "end": 9.0417}],
+ "texts": [{"t0": 0, "t1": 999, "text": "Every Christmas Mom\nNEEDS to see this 🫣🎁", "size": 70, "y": 0.15}],
+ "music": "/home/user/limitless/products/new-dec1/hooks/audio/h3.wav", "music_start": 0, "music_vol": 1.0}

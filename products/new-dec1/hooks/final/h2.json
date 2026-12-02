@@ -1,0 +1,6 @@
+{"out": "../products/new-dec1/hooks/final/h2-FINAL-720.mp4", "fps": 30,
+ "segments": [{"file": "/home/user/limitless/products/new-dec1/hooks/final/h2-hook.mp4", "start": 0, "end": 2.9667},
+              {"file": "/home/user/limitless/products/new-dec1/broll/broll-2-720p.mp4", "start": 0, "end": 9.0417}],
+ "texts": [{"t0": 0, "t1": 5.0, "text": "Christmas Lovers...\nThis is for you 🎅✨", "size": 70, "y": 0.19},
+           {"t0": 9.0, "t1": 999, "text": "Comment \"PUFF\"\nif you need it ❄️💖", "size": 62, "y": 0.19}],
+ "music": "/home/user/limitless/products/new-dec1/hooks/audio/h2.wav", "music_start": 0, "music_vol": 1.0}

@@ -3,3 +3,5 @@
 - character-46.jpg — Unsplash https://unsplash.com/photos/woman-in-black-jacket-and-knit-cap-standing-on-snow-covered-ground-during-daytime-4_SfTecQE9M (free) — roșcat-blondă, căciulă neagră (28 nov 2026, full res)
 - character-47.jpg — Unsplash https://unsplash.com/photos/woman-in-green-sweater-sits-by-christmas-tree-G7zZJ4GAIzM (free) — blondă, pulover verde, brad (28 nov 2026, full res)
 - character-48.jpg — Unsplash https://unsplash.com/photos/mt2UHoaYxlM (free) — blondă, hanorac mentă, look american, 4000x6000 (28 nov 2026, full res)
+- character-49.jpg — Unsplash https://unsplash.com/photos/a-woman-in-a-white-sweater-holding-a-candy-cane-in-front-of-a-christmas-tree-afeo3MiWdZE (free) — brunetă, pulover crem, brad, 4000x6000 (2 dec 2026)
+- character-50.jpg — Unsplash https://unsplash.com/photos/woman-in-blue-denim-jeans-and-white-sweater-sitting-on-gray-sofa-DhmDpylwJzQ (free) — blondă, ochelari, pulover crem, 4000x6000 (2 dec 2026)

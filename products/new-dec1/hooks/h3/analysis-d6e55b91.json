@@ -1,0 +1,20 @@
+{
+ "higgsfield_analysis_id": "d6e55b91-4d92-4df5-a03c-82d8e7a95db4",
+ "scenes": [
+  {
+   "time": "0:00-0:02",
+   "audio": "VOICE: 'Three, two, one.'",
+   "visual": "store aisle, hand lifts white cloth off wooden tray revealing product"
+  },
+  {
+   "time": "0:02-0:08",
+   "audio": "click + 'Jingle Bell Rock'",
+   "visual": "B-roll (replaced)"
+  },
+  {
+   "time": "0:08-0:12",
+   "audio": "Boy: 'Mom, look!' Woman: 'What is that?' Boy: 'It's Santa!'",
+   "visual": "mom+boy couch \u2014 NOT usable for us, cut audio before 8s"
+  }
+ ]
+}

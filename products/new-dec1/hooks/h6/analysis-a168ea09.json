@@ -1,0 +1,40 @@
+{
+ "higgsfield_analysis_id": "a168ea09-22d0-4944-83a4-53e745383cde",
+ "scenes": [
+  {
+   "time": "0:00-0:04",
+   "audio": "VOICE: 'Three, two, one, let's see how this turns out.'",
+   "visual": "woman 40s blonde, green knit sweater, gold hoops, jeans, holds fluffy blanket over box then reveals box; tree + stockings + brick fireplace"
+  },
+  {
+   "time": "0:04-0:08",
+   "audio": "pop music",
+   "visual": "overhead dark wood table, slides box open, lifts pink pen"
+  },
+  {
+   "time": "0:08-0:09",
+   "audio": "",
+   "visual": "child colors Christmas tree outline green"
+  },
+  {
+   "time": "0:09-0:10",
+   "audio": "",
+   "visual": "dryer puffs tree"
+  },
+  {
+   "time": "0:10-0:13",
+   "audio": "",
+   "visual": "dryer puffs big pink heart"
+  },
+  {
+   "time": "0:13-0:15",
+   "audio": "",
+   "visual": "finger presses puffy heart"
+  },
+  {
+   "time": "0:15-0:17",
+   "audio": "",
+   "visual": "finger presses finished 3D tree"
+  }
+ ]
+}

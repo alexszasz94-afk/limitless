@@ -1,0 +1,5 @@
+{"out": "../products/new-dec1/hooks/final/h1-FINAL-720.mp4", "fps": 30,
+ "segments": [{"file": "/home/user/limitless/products/new-dec1/hooks/final/h1-hook.mp4", "start": 0, "end": 4.07},
+              {"file": "/home/user/limitless/products/new-dec1/broll/broll-1-720p.mp4", "start": 0, "end": 9.0417}],
+ "texts": [{"t0": 0, "t1": 999, "text": "DO NOT show this to a\nChristmas-aholic 🙈🎄...", "size": 70, "y": 0.66}],
+ "music": "/home/user/limitless/products/new-dec1/hooks/audio/h1.wav", "music_start": 0, "music_vol": 1.0}

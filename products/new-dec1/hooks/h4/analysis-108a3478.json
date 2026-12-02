@@ -1,0 +1,25 @@
+{
+ "higgsfield_analysis_id": "108a3478-5e91-47ec-a9fa-e4e6bd56e9c9",
+ "scenes": [
+  {
+   "time": "0:00-0:01",
+   "audio": "music only (Christmas pop ballad)",
+   "visual": "hand red nails pulls box from store shelf"
+  },
+  {
+   "time": "0:01-0:02",
+   "audio": "",
+   "visual": "box placed in red shopping cart"
+  },
+  {
+   "time": "0:02-0:03",
+   "audio": "",
+   "visual": "checkout, card on terminal, box on belt"
+  },
+  {
+   "time": "0:03-0:11",
+   "audio": "",
+   "visual": "home unboxing/keychains (replaced)"
+  }
+ ]
+}

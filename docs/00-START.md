@@ -3,6 +3,7 @@
 Fișier scurt, ca un chat nou să nu se blocheze citind tot. Nimic nu s-a șters: istoricul complet e în `docs/02-reguli.md` (toate regulile, datate) și în celelalte fișiere. Le deschizi DOAR când lucrul de acum le cere.
 
 ## Unde am rămas
+- **2 dec — Puffy pens, 6 clipuri cu hook-uri copiate** (cutia noastră, personaje noi, camerele din B-roll, Seedance 2.5 720p + texte adaptate + muzica originalului): `products/new-dec1/hooks/final/h1..h6-FINAL-720.mp4`. h5/h6 au B-roll NOU (urs polar/mănușă/glob, coroniță/fundă). Plan + joburi + lecții: `products/new-dec1/hooks/PLAN.md`, `JOBS.md`. **Pasul următor:** OK de la Szasz → Topaz 4K; h7/h8 (DgblZ96tjwu, DgbS3z4tgId) nedescărcate (rate-limit Instagram).
 - **1 dec — Puffy pens (produs nou):** 5 videouri copiate cu Genjutsu 720p după @pufflypens, montate cu textul lor + emoji noi și muzica lor: `products/new-dec1/out/puffy-v1..v5.mp4`. Detalii și lecții: `products/new-dec1.md`. Princess Carriage Seat (Royal Pup Club): `products/princess-carriage-seat.md`.
 - **7 nov — lot Snoopy (HeatPup), 3 videouri după reelul Grinch „Do NOT let a Grinch mom see this”** (metoda creatorilor: hook Kling video-edit + B-roll v4/v5 + conector + telecomandă + cozy): `products/snoopy-lot-nov7/snoopy-nov7-1..3.mp4` (720p mărit local la 1080x1920; 1080p din Higgsfield doar când zice Szasz).
 - Ultimul lucru făcut: **proiectul `seedance-method/`** (separat de halate), testul 02 — reel Snoopy x In-N-Out → nișa **Grinch**.

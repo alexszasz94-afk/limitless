@@ -1,0 +1,5 @@
+{"out": "../products/new-dec1/pinata/pinata-FINAL-1080.mp4", "fps": 30,
+ "segments": [{"file": "/home/user/limitless/products/new-dec1/pinata/pinata-r2.mp4", "start": 0, "end": 5.0},
+              {"file": "/home/user/limitless/products/new-dec1/broll/broll-1-720p.mp4", "start": 0, "end": 9.0417}],
+ "texts": [{"t0": 0, "t1": 999, "text": "We filled a Santa piñata\nwith Puffly Pens 🎅💥", "size": 70, "y": 0.62}],
+ "music": "/home/user/limitless/products/new-dec1/pinata/pinata-audio.wav", "music_start": 0, "music_vol": 1.0}

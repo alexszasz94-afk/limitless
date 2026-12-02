@@ -1,4 +1,4 @@
-# Research AliExpress — 67 de produse, mai ales de Crăciun (26 Nov 2026)
+# Research AliExpress — 77 de produse, mai ales de Crăciun (2 Dec 2026)
 
 Board cu poze: https://claude.ai/artifact/8XheU6FkHoaHgTLPfzZ32N
 
@@ -10,75 +10,275 @@ Sus: baze de nișat custom (12, rundele 4–5 din 25 nov; listate săptămâna a
 
 | # | Produs | Cât de nou | Scor | Preț furnizor | Comenzi | Rating | Preț propus |
 |---|---|---|---|---|---|---|---|
-| 1 | Name-and-Face Collar Projector | bază de nișat custom | 43/50 | $23.39 to $25.29 | 1 | none shown | $49.99 to $59.99 |
-| 2 | Clip-On LED Wing Light | bază de nișat custom | 42/50 | $10.19 to $36.89 | about 247 on the biggest, then 95, 49, 41, 30 and less | none shown | $44.99 to $49.99 |
-| 3 | Light-Up Inflatable Dog (5 ft) | bază de nișat custom | 41/50 | $25.32 to $38.89 | 38 and 6 | none shown | $69 to $79 |
-| 4 | Highland Cow Light-Up Inflatable (5 ft) | bază de nișat custom | 40/50 | $57.79 | none shown | none shown | $99 to $119 |
-| 5 | Car Alarm Clock With Engine Sound | bază de nișat custom | 38/50 | $39.32 to $57.19 | 9, 3, 1 and less | none shown | $89 to $99 |
-| 6 | Dog Door Hanger With Lit Paw and Icicles | bază de nișat custom | 37/50 | $10.79 | none shown | none shown | $39.99 to $49.99 |
-| 7 | Personalised Pet Memorial Stone | bază de nișat custom | 35/50 | $20.09 to $22.06 | 1 | none shown | $49.99 to $59.99 |
-| 8 | Glowing Animal Yard Statue | bază de nișat custom | 35/50 | $24.52 to $63.39 | 70 on the dog series; none shown on the newest | none shown | $99 to $119 |
-| 9 | Motorcycle Alarm Clock | bază de nișat custom | 33/50 | $24.59 | none shown | none shown | $39.99 to $49.99 |
-| 10 | Hand-Crank Music Box With Your Own Song | bază de nișat custom | 32/50 | $42.49 | none shown on the newest; 1,000+ on an older custom-print box | 4.8 on the older one | $89 to $99 |
-| 11 | LED Neon Shape Sign | bază de nișat custom | 31/50 | $15.62 to $56.99 | up to 121 on older shapes | none shown | $79 to $89 |
-| 12 | Embroidered Name Robe | bază de nișat custom | 30/50 | $18.69 | 1 on the newest; 100 and 33 on older ones | none shown | add-on of $10 to $15 on our robes |
-| 13 | Christmas Sleigh Pet Bed | val nou de listări | 44/50 | $11.09 to $36.59 | about 120 across 11 listings | 5.0 on the few rated | $39.99 to $49.99 |
-| 14 | Electric Cat Whack-a-Mole Toy | val nou de listări | 42/50 | $8.33 to $12.45 | 365, 269, 238, 60, 59 | 4.9, 4.7, 4.6 | $39.99 with spare feather set |
-| 15 | Pet Christmas Tree Costume | val nou de listări | 42/50 | real price not shown (promo prices only) | 86, 56, 54, 44, 35 | 4.8 to 5.0 | $39.99 for a 2-cape set |
-| 16 | Giraffe Automatic Rope Cat Teaser | val nou de listări | 42/50 | $7.33 to $10.19 | 468 and 258 | 4.9 and 4.6 | $39.99 as a set with spare ropes |
-| 17 | Lying Santa Roof Inflatable (8 to 12 ft) | val nou de listări | 41/50 | $28.31 to $102.70 | about 172 across 7 listings | 4.4 on the one rated listing | $79 to $129 |
-| 18 | Stacked Santa, Reindeer and Snowman Inflatable (7.8 ft) | val nou de listări | 39/50 | $32.74 to $49.57 | 265 and 260 | 5.0 and 5.0 | $79 to $89 |
-| 19 | Christmas Magic Trail Wall Light | val nou de listări | 37/50 | $12.50 to $18.93 | 2,000+ and 1,000+ | 4.9 and 4.9 | $39.99 |
-| 20 | Santa in a Hot Cocoa Mug Inflatable (6 ft) | val nou de listări | 35/50 | $35.66 to $46.98 | 212 and 45 | 4.9 | $89 to $99 |
-| 21 | Christmas Squishy Surprise Box | val nou de listări | 35/50 | $1.09 to $21 | 137, 100, 97, 97, 88 and more | mixed: 2 to 5 | $39.99 for a full gift box |
-| 22 | LED Starburst Christmas Ball (30 or 50 cm) | val nou de listări | 34/50 | $8.55 to $13.12 | 411 and 193 | not shown | $39.99 for the 50 cm or a set of 3 |
-| 23 | Lighted Musical Village House With Skaters | val nou de listări | 33/50 | $14.59 to $16.59 | 279 and 278 | 4.9 and 4.9 | $39.99 to $49.99 |
-| 24 | Recordable Christmas Tree Message Bottle | val nou de listări | 33/50 | $5.82 to $19.99 | 215, 190, 84, 71 and more | 5.0 on the best, 3.5 on the biggest | $39.99 for a set of 2 |
-| 25 | Glowing Crochet Door Strands | val nou de listări | 33/50 | $1.09 to $12.85 | 1,000+ on the top listing | 4.9 on the top, 1 to 3.2 on copies | $39.99 for a set of 3 |
-| 26 | Snowman Magic Fountain Light | val nou de listări | 31/50 | $9.75 to $23.79 | 65, 43, 32 and more | mostly 5.0, one 1.0 | $39.99 to $49.99 for a pair |
-| 27 | Christmas Tree Cat Tower With Caves | foarte nou, aproape fără comenzi | 40/50 | $20.19 to $131.49 | none shown | none shown | $99 to $129 |
-| 28 | Campfire Friends Inflatable (8 to 10 ft) | foarte nou, aproape fără comenzi | 40/50 | $73.79 to $90.09 | none shown | none shown | $149 to $169 |
-| 29 | Tornado Vortex Lamp | foarte nou, aproape fără comenzi | 39/50 | $34.69 to $69.99 (small ones from $10.32) | about 22 across 12 listings | 5.0 on five listings with 1 to 8 orders | $69 to $99 |
-| 30 | Dog Tissue Box Snuffle Toy | foarte nou, aproape fără comenzi | 39/50 | $11.59 to $25.89 | 1 on fresh listings; 269, 191, 72 on older ones | 4.6 to 5.0 on the older ones | $39.99 as a set of 2 |
-| 31 | Cardinal Memorial Light | foarte nou, aproape fără comenzi | 38/50 | $20.05 to $31.39 | none shown | none shown | $59 to $69 |
-| 32 | Clamp-On Desk Cat Bed | foarte nou, aproape fără comenzi | 38/50 | $24.25 to $83.69 | about 8 on fresh listings; 1,000+ and 700+ on older ones | 4.8 and 4.9 on the older ones | $59 to $69 |
-| 33 | Duck Pedal Treat Dispenser | foarte nou, aproape fără comenzi | 38/50 | $19.55 to $32.99 | none shown on the fresh listings | none shown | $39.99 to $49.99 |
-| 34 | Snowman Icicle Railing Light | foarte nou, aproape fără comenzi | 38/50 | $14.17 to $27.69 | 25, 20, 15, 14 and less | 5.0 on the one rated | $59 to $69 for a set of 3 |
-| 35 | Christmas Tree With Legs | foarte nou, aproape fără comenzi | 38/50 | $11.65 to $36.19 | 35 on the cheaper listing | none shown | $49.99 |
-| 36 | Dog-Shaped Fur Keepsake Box With Name | foarte nou, aproape fără comenzi | 37/50 | $17.33 | none shown | none shown | $49.99 |
-| 37 | Flower and Cloud Cat Tower (72 in) | foarte nou, aproape fără comenzi | 37/50 | $97.39 | none shown | none shown | $179 to $199 |
-| 38 | Christmas Village Projection Centerpiece | foarte nou, aproape fără comenzi | 37/50 | $14.62 to $69.59 | 67 on the best-rated, 115 and 47 on cheap copies | 5.0 on one, 1.5 and 2.0 on the best-selling cheap ones | $79 to $99 (the $42 to $70 version only) |
-| 39 | Remote-Control Blooming Rose Bouquet (building blocks) | foarte nou, aproape fără comenzi | 37/50 | $84.39 | none shown | none shown | $149 to $169 |
-| 40 | Angel-Wing Pet Memorial Statue (solar) | foarte nou, aproape fără comenzi | 36/50 | $27.49 to $31.19 | none shown on the new ones; 84 and 120 on older angel statues | none shown | $59 to $69 |
-| 41 | Stained-Glass Style Block Lamp (2,365 pieces) | foarte nou, aproape fără comenzi | 36/50 | $99.69 | none shown | none shown | $179 to $199 |
-| 42 | Solar Santa Sleigh Light-Waterfall Stake | foarte nou, aproape fără comenzi | 36/50 | $13.01 to $39.69 | about 29 across 19 listings | 5.0 on the one rated | $49.99 for a pair |
-| 43 | Rotating Santa Sleigh Tree Topper | foarte nou, aproape fără comenzi | 36/50 | $11.40 to $47.19 | about 6 across 6 fresh listings; 45 and 40 on older ones | 5.0 and 4.8 on the older ones | $59 to $69 |
-| 44 | LED Fireplace Lantern | foarte nou, aproape fără comenzi | 35/50 | $9.95 to $19.69 | none shown | none shown | $39.99 to $49.99 |
-| 45 | Butterfly Projection Lamp | foarte nou, aproape fără comenzi | 35/50 | $14.65 | none shown | none shown | $39.99 to $49.99 |
-| 46 | Infinity Cube Lamp | foarte nou, aproape fără comenzi | 35/50 | $15.05 to $36.51 | about 5 on fresh listings; 276, 234, 176 on older ones | 4.6 to 5.0 on the older ones | $59 to $69 |
-| 47 | Valentine Squishy Box (24 pieces) | foarte nou, aproape fără comenzi | 35/50 | $3.05 to $23.29 | none shown | none shown | $39.99 for a large or double set |
-| 48 | Copper-Look Bird Bath and Feeder With Hummingbirds | foarte nou, aproape fără comenzi | 34/50 | $12.05 | none shown | none shown | $49.99 |
-| 49 | Gingerbread House Music Box With Train | foarte nou, aproape fără comenzi | 33/50 | $15.25 to $85.09 | none shown | none shown | $99 to $119 |
-| 50 | Auto-Blooming Flower Lamp With Date | foarte nou, aproape fără comenzi | 33/50 | $15.65 | none shown | none shown | $49.99 |
-| 51 | Inflatable Gingerbread Man With Gift (8 ft) | listare nouă, un singur vânzător | 39/50 | $44.89 | 5,000+ | 4.9 | $99 to $119 |
-| 52 | Pet Stairs With a Hidden Cave | listare nouă, un singur vânzător | 38/50 | $8.68 to $13.57 | 115 and 48 | 4.9 | $39.99 to $49.99 |
-| 53 | Roller-Coaster Santa Train Music Box | listare nouă, un singur vânzător | 36/50 | $60.99 | 17 | 5.0 | $119 to $129 |
-| 54 | Santa Sleigh Flying Over a Snow Village (34 cm) | listare nouă, un singur vânzător | 34/50 | $48.30 | 37 | 4.5 | $99 to $119 |
-| 55 | Cat Window Hammock With Wooden Frame | listare nouă, un singur vânzător | 34/50 | $21.67 to $27.38 | 291 | 4.9 | $49.99 |
-| 56 | LED Ferris Wheel Christmas Scene | listare nouă, un singur vânzător | 33/50 | $21.89 | 138 | not shown | $59.99 |
-| 57 | 5 ft Snowman Inflatable With Rotating Lights | listare nouă, un singur vânzător | 32/50 | $9.25 | 511 | 4.9 | $39.99 to $49.99 |
-| 58 | Ceramic-Look Lit Tree With Train Base | listare nouă, un singur vânzător | 32/50 | $17.33 | 229 | 4.9 | $49.99 |
-| 59 | Musical Carousel Tree With Climbing Santa | listare nouă, un singur vânzător | 31/50 | $27.56 | 52 | 4.5 | $59.99 |
-| 60 | Santa Riding the Dog Costume | deja cunoscut | 44/50 | $15.99 to $21.65 | 361, 218, 41 | 4.9 to 5.0 | $39.99 only as a set |
-| 61 | Pop-Up Pre-Decorated Christmas Tree | deja cunoscut | 41/50 | $48.76 to $98.47 | 391, 51, 27 | 4.4 on the biggest, 5.0 on the 51-sold | $129 to $149 |
-| 62 | Felt Christmas Tree Cat House | deja cunoscut | 40/50 | $24.79 to $36.08 | 90 and 39 | 4.8 and 4.9 | $49.99 |
-| 63 | Electric Climbing Santa (rope or ladder) | deja cunoscut | 36/50 | $13.28 to $13.55 | 1,000+ and 52 | 4.6 and 5.0 | $39.99 for a 2-pack |
-| 64 | 10 ft Sitting Santa Inflatable With Reindeer | deja cunoscut | 36/50 | $83.96 | 1,000+ | 4.9 | $149 to $169 |
-| 65 | AI Talking Plush Pet | deja cunoscut | 35/50 | $31.27 to $92.99 | 1,000+ on each main listing | 4.9 and 4.5 | $79 to $129 |
-| 66 | Inflatable Santa Climbing In Through the Window | deja cunoscut | 35/50 | $23.06 to $35.26 | 461 and 287 | 4.7 and 4.9 | $49.99 to $59.99 |
-| 67 | Plush Smart Hand Warmer | deja cunoscut | 31/50 | $10.79 | 3,000+ | 4.9 | $39.99 for a 2-pack |
+| 1 | Fleece-Lined 'Bare Leg' Tights | cerere dovedită (Meta ads / TikTok Shop) | 37/50 | $2.33 to $6.40 | 10,000+ on two listings, 4,000+ on a third | 4.4 to 4.6 | $39.99 for a 3-pack |
+| 2 | USB Heated Shawl | cerere dovedită (Meta ads / TikTok Shop) | 36/50 | $14.99 to $23.99 | 566, 507, 431, 193 | 4.9 on the main ones, 3.9 and 4.2 on two cheap ones | $69 to $89 |
+| 3 | Bible Verse Jar | cerere dovedită (Meta ads / TikTok Shop) | 35/50 | $4.33 to $6.59 | 1,000+, 1,000+, 919 | 4.6 to 5.0 | $39.99 as a gift set of 2 or with a stand |
+| 4 | Tummy-Control Bodysuit | cerere dovedită (Meta ads / TikTok Shop) | 34/50 | $4.10 to $8 | 10,000+, 5,000+, 3,000+ | 4.5 to 4.9 | $39.99 |
+| 5 | Cordless Hair Straightening Brush | cerere dovedită (Meta ads / TikTok Shop) | 34/50 | $8.08 to $36.12 | 4,000+ and 3,000+ on older ones; 277, 261, 218 on recent ones | 4.4 to 5.0 | $49.99 to $59.99 |
+| 6 | Plush Pet Sofa Cover | cerere dovedită (Meta ads / TikTok Shop) | 34/50 | $5.74 to $9.38 | 4,000+ on plush sofa covers; 2,000+ on the pet version | 4.6 to 4.9 | $39.99 |
+| 7 | Hands-Free Neck Light | cerere dovedită (Meta ads / TikTok Shop) | 32/50 | $3.44 to $6.25 | 3,000+, 2,000+, 2,000+ | 4.8 to 4.9 | $29.99, or $39.99 for two |
+| 8 | Waterproof Slip-On Winter Boots | cerere dovedită (Meta ads / TikTok Shop) | 31/50 | $10.68 to $25.88 | 2,000+, 1,000+, 1,000+ | 4.7 to 4.9 | $69 to $79 |
+| 9 | Knit Zip-Up Cardigan | cerere dovedită (Meta ads / TikTok Shop) | 30/50 | $31.71 to $31.95 | 5,000+ and 2,000+ | 4.9 | $59 to $69 |
+| 10 | Wireless 'Jelly' Bra | cerere dovedită (Meta ads / TikTok Shop) | 29/50 | $2.50 to $8.19 | 4,000+, 2,000+, 2,000+ | 4.3 to 4.7 | $39.99 for a 3-pack |
+| 11 | Name-and-Face Collar Projector | bază de nișat custom | 43/50 | $23.39 to $25.29 | 1 | none shown | $49.99 to $59.99 |
+| 12 | Clip-On LED Wing Light | bază de nișat custom | 42/50 | $10.19 to $36.89 | about 247 on the biggest, then 95, 49, 41, 30 and less | none shown | $44.99 to $49.99 |
+| 13 | Light-Up Inflatable Dog (5 ft) | bază de nișat custom | 41/50 | $25.32 to $38.89 | 38 and 6 | none shown | $69 to $79 |
+| 14 | Highland Cow Light-Up Inflatable (5 ft) | bază de nișat custom | 40/50 | $57.79 | none shown | none shown | $99 to $119 |
+| 15 | Car Alarm Clock With Engine Sound | bază de nișat custom | 38/50 | $39.32 to $57.19 | 9, 3, 1 and less | none shown | $89 to $99 |
+| 16 | Dog Door Hanger With Lit Paw and Icicles | bază de nișat custom | 37/50 | $10.79 | none shown | none shown | $39.99 to $49.99 |
+| 17 | Personalised Pet Memorial Stone | bază de nișat custom | 35/50 | $20.09 to $22.06 | 1 | none shown | $49.99 to $59.99 |
+| 18 | Glowing Animal Yard Statue | bază de nișat custom | 35/50 | $24.52 to $63.39 | 70 on the dog series; none shown on the newest | none shown | $99 to $119 |
+| 19 | Motorcycle Alarm Clock | bază de nișat custom | 33/50 | $24.59 | none shown | none shown | $39.99 to $49.99 |
+| 20 | Hand-Crank Music Box With Your Own Song | bază de nișat custom | 32/50 | $42.49 | none shown on the newest; 1,000+ on an older custom-print box | 4.8 on the older one | $89 to $99 |
+| 21 | LED Neon Shape Sign | bază de nișat custom | 31/50 | $15.62 to $56.99 | up to 121 on older shapes | none shown | $79 to $89 |
+| 22 | Embroidered Name Robe | bază de nișat custom | 30/50 | $18.69 | 1 on the newest; 100 and 33 on older ones | none shown | add-on of $10 to $15 on our robes |
+| 23 | Christmas Sleigh Pet Bed | val nou de listări | 44/50 | $11.09 to $36.59 | about 120 across 11 listings | 5.0 on the few rated | $39.99 to $49.99 |
+| 24 | Electric Cat Whack-a-Mole Toy | val nou de listări | 42/50 | $8.33 to $12.45 | 365, 269, 238, 60, 59 | 4.9, 4.7, 4.6 | $39.99 with spare feather set |
+| 25 | Pet Christmas Tree Costume | val nou de listări | 42/50 | real price not shown (promo prices only) | 86, 56, 54, 44, 35 | 4.8 to 5.0 | $39.99 for a 2-cape set |
+| 26 | Giraffe Automatic Rope Cat Teaser | val nou de listări | 42/50 | $7.33 to $10.19 | 468 and 258 | 4.9 and 4.6 | $39.99 as a set with spare ropes |
+| 27 | Lying Santa Roof Inflatable (8 to 12 ft) | val nou de listări | 41/50 | $28.31 to $102.70 | about 172 across 7 listings | 4.4 on the one rated listing | $79 to $129 |
+| 28 | Stacked Santa, Reindeer and Snowman Inflatable (7.8 ft) | val nou de listări | 39/50 | $32.74 to $49.57 | 265 and 260 | 5.0 and 5.0 | $79 to $89 |
+| 29 | Christmas Magic Trail Wall Light | val nou de listări | 37/50 | $12.50 to $18.93 | 2,000+ and 1,000+ | 4.9 and 4.9 | $39.99 |
+| 30 | Santa in a Hot Cocoa Mug Inflatable (6 ft) | val nou de listări | 35/50 | $35.66 to $46.98 | 212 and 45 | 4.9 | $89 to $99 |
+| 31 | Christmas Squishy Surprise Box | val nou de listări | 35/50 | $1.09 to $21 | 137, 100, 97, 97, 88 and more | mixed: 2 to 5 | $39.99 for a full gift box |
+| 32 | LED Starburst Christmas Ball (30 or 50 cm) | val nou de listări | 34/50 | $8.55 to $13.12 | 411 and 193 | not shown | $39.99 for the 50 cm or a set of 3 |
+| 33 | Lighted Musical Village House With Skaters | val nou de listări | 33/50 | $14.59 to $16.59 | 279 and 278 | 4.9 and 4.9 | $39.99 to $49.99 |
+| 34 | Recordable Christmas Tree Message Bottle | val nou de listări | 33/50 | $5.82 to $19.99 | 215, 190, 84, 71 and more | 5.0 on the best, 3.5 on the biggest | $39.99 for a set of 2 |
+| 35 | Glowing Crochet Door Strands | val nou de listări | 33/50 | $1.09 to $12.85 | 1,000+ on the top listing | 4.9 on the top, 1 to 3.2 on copies | $39.99 for a set of 3 |
+| 36 | Snowman Magic Fountain Light | val nou de listări | 31/50 | $9.75 to $23.79 | 65, 43, 32 and more | mostly 5.0, one 1.0 | $39.99 to $49.99 for a pair |
+| 37 | Christmas Tree Cat Tower With Caves | foarte nou, aproape fără comenzi | 40/50 | $20.19 to $131.49 | none shown | none shown | $99 to $129 |
+| 38 | Campfire Friends Inflatable (8 to 10 ft) | foarte nou, aproape fără comenzi | 40/50 | $73.79 to $90.09 | none shown | none shown | $149 to $169 |
+| 39 | Tornado Vortex Lamp | foarte nou, aproape fără comenzi | 39/50 | $34.69 to $69.99 (small ones from $10.32) | about 22 across 12 listings | 5.0 on five listings with 1 to 8 orders | $69 to $99 |
+| 40 | Dog Tissue Box Snuffle Toy | foarte nou, aproape fără comenzi | 39/50 | $11.59 to $25.89 | 1 on fresh listings; 269, 191, 72 on older ones | 4.6 to 5.0 on the older ones | $39.99 as a set of 2 |
+| 41 | Cardinal Memorial Light | foarte nou, aproape fără comenzi | 38/50 | $20.05 to $31.39 | none shown | none shown | $59 to $69 |
+| 42 | Clamp-On Desk Cat Bed | foarte nou, aproape fără comenzi | 38/50 | $24.25 to $83.69 | about 8 on fresh listings; 1,000+ and 700+ on older ones | 4.8 and 4.9 on the older ones | $59 to $69 |
+| 43 | Duck Pedal Treat Dispenser | foarte nou, aproape fără comenzi | 38/50 | $19.55 to $32.99 | none shown on the fresh listings | none shown | $39.99 to $49.99 |
+| 44 | Snowman Icicle Railing Light | foarte nou, aproape fără comenzi | 38/50 | $14.17 to $27.69 | 25, 20, 15, 14 and less | 5.0 on the one rated | $59 to $69 for a set of 3 |
+| 45 | Christmas Tree With Legs | foarte nou, aproape fără comenzi | 38/50 | $11.65 to $36.19 | 35 on the cheaper listing | none shown | $49.99 |
+| 46 | Dog-Shaped Fur Keepsake Box With Name | foarte nou, aproape fără comenzi | 37/50 | $17.33 | none shown | none shown | $49.99 |
+| 47 | Flower and Cloud Cat Tower (72 in) | foarte nou, aproape fără comenzi | 37/50 | $97.39 | none shown | none shown | $179 to $199 |
+| 48 | Christmas Village Projection Centerpiece | foarte nou, aproape fără comenzi | 37/50 | $14.62 to $69.59 | 67 on the best-rated, 115 and 47 on cheap copies | 5.0 on one, 1.5 and 2.0 on the best-selling cheap ones | $79 to $99 (the $42 to $70 version only) |
+| 49 | Remote-Control Blooming Rose Bouquet (building blocks) | foarte nou, aproape fără comenzi | 37/50 | $84.39 | none shown | none shown | $149 to $169 |
+| 50 | Angel-Wing Pet Memorial Statue (solar) | foarte nou, aproape fără comenzi | 36/50 | $27.49 to $31.19 | none shown on the new ones; 84 and 120 on older angel statues | none shown | $59 to $69 |
+| 51 | Stained-Glass Style Block Lamp (2,365 pieces) | foarte nou, aproape fără comenzi | 36/50 | $99.69 | none shown | none shown | $179 to $199 |
+| 52 | Solar Santa Sleigh Light-Waterfall Stake | foarte nou, aproape fără comenzi | 36/50 | $13.01 to $39.69 | about 29 across 19 listings | 5.0 on the one rated | $49.99 for a pair |
+| 53 | Rotating Santa Sleigh Tree Topper | foarte nou, aproape fără comenzi | 36/50 | $11.40 to $47.19 | about 6 across 6 fresh listings; 45 and 40 on older ones | 5.0 and 4.8 on the older ones | $59 to $69 |
+| 54 | LED Fireplace Lantern | foarte nou, aproape fără comenzi | 35/50 | $9.95 to $19.69 | none shown | none shown | $39.99 to $49.99 |
+| 55 | Butterfly Projection Lamp | foarte nou, aproape fără comenzi | 35/50 | $14.65 | none shown | none shown | $39.99 to $49.99 |
+| 56 | Infinity Cube Lamp | foarte nou, aproape fără comenzi | 35/50 | $15.05 to $36.51 | about 5 on fresh listings; 276, 234, 176 on older ones | 4.6 to 5.0 on the older ones | $59 to $69 |
+| 57 | Valentine Squishy Box (24 pieces) | foarte nou, aproape fără comenzi | 35/50 | $3.05 to $23.29 | none shown | none shown | $39.99 for a large or double set |
+| 58 | Copper-Look Bird Bath and Feeder With Hummingbirds | foarte nou, aproape fără comenzi | 34/50 | $12.05 | none shown | none shown | $49.99 |
+| 59 | Gingerbread House Music Box With Train | foarte nou, aproape fără comenzi | 33/50 | $15.25 to $85.09 | none shown | none shown | $99 to $119 |
+| 60 | Auto-Blooming Flower Lamp With Date | foarte nou, aproape fără comenzi | 33/50 | $15.65 | none shown | none shown | $49.99 |
+| 61 | Inflatable Gingerbread Man With Gift (8 ft) | listare nouă, un singur vânzător | 39/50 | $44.89 | 5,000+ | 4.9 | $99 to $119 |
+| 62 | Pet Stairs With a Hidden Cave | listare nouă, un singur vânzător | 38/50 | $8.68 to $13.57 | 115 and 48 | 4.9 | $39.99 to $49.99 |
+| 63 | Roller-Coaster Santa Train Music Box | listare nouă, un singur vânzător | 36/50 | $60.99 | 17 | 5.0 | $119 to $129 |
+| 64 | Santa Sleigh Flying Over a Snow Village (34 cm) | listare nouă, un singur vânzător | 34/50 | $48.30 | 37 | 4.5 | $99 to $119 |
+| 65 | Cat Window Hammock With Wooden Frame | listare nouă, un singur vânzător | 34/50 | $21.67 to $27.38 | 291 | 4.9 | $49.99 |
+| 66 | LED Ferris Wheel Christmas Scene | listare nouă, un singur vânzător | 33/50 | $21.89 | 138 | not shown | $59.99 |
+| 67 | 5 ft Snowman Inflatable With Rotating Lights | listare nouă, un singur vânzător | 32/50 | $9.25 | 511 | 4.9 | $39.99 to $49.99 |
+| 68 | Ceramic-Look Lit Tree With Train Base | listare nouă, un singur vânzător | 32/50 | $17.33 | 229 | 4.9 | $49.99 |
+| 69 | Musical Carousel Tree With Climbing Santa | listare nouă, un singur vânzător | 31/50 | $27.56 | 52 | 4.5 | $59.99 |
+| 70 | Santa Riding the Dog Costume | deja cunoscut | 44/50 | $15.99 to $21.65 | 361, 218, 41 | 4.9 to 5.0 | $39.99 only as a set |
+| 71 | Pop-Up Pre-Decorated Christmas Tree | deja cunoscut | 41/50 | $48.76 to $98.47 | 391, 51, 27 | 4.4 on the biggest, 5.0 on the 51-sold | $129 to $149 |
+| 72 | Felt Christmas Tree Cat House | deja cunoscut | 40/50 | $24.79 to $36.08 | 90 and 39 | 4.8 and 4.9 | $49.99 |
+| 73 | Electric Climbing Santa (rope or ladder) | deja cunoscut | 36/50 | $13.28 to $13.55 | 1,000+ and 52 | 4.6 and 5.0 | $39.99 for a 2-pack |
+| 74 | 10 ft Sitting Santa Inflatable With Reindeer | deja cunoscut | 36/50 | $83.96 | 1,000+ | 4.9 | $149 to $169 |
+| 75 | AI Talking Plush Pet | deja cunoscut | 35/50 | $31.27 to $92.99 | 1,000+ on each main listing | 4.9 and 4.5 | $79 to $129 |
+| 76 | Inflatable Santa Climbing In Through the Window | deja cunoscut | 35/50 | $23.06 to $35.26 | 461 and 287 | 4.7 and 4.9 | $49.99 to $59.99 |
+| 77 | Plush Smart Hand Warmer | deja cunoscut | 31/50 | $10.79 | 3,000+ | 4.9 | $39.99 for a 2-pack |
 
-## 1. Name-and-Face Collar Projector — scor 43/50 — bază de nișat custom
+## 1. Fleece-Lined 'Bare Leg' Tights — scor 37/50 — cerere dovedită (Meta ads / TikTok Shop)
+
+Ce e: Tights that look sheer like bare legs from outside and are lined with thick fleece inside.
+
+Potențial: The stretch-and-reveal shot (pull the top open, show the fleece) is a proven visual. Costs about $2 at the supplier.
+
+Link AliExpress: [10,000+ sold, $2.33](https://www.aliexpress.us/item/3256806071247093.html) · [4,000+ sold](https://www.aliexpress.us/item/3256806011668933.html)
+
+Dovadă de cerere: TikTok Shop US, week of 16 to 22 Nov: 22,322 and 21,613 units for the top two fleece-lined tights, sold at $10 to $28.
+
+Concept 1 (Pattern interrupt), hook EN: "It is 28 degrees. Yes, those are my bare legs." — Woman in a skirt in the snow, friend stares, she pulls the waistband to show the fleece.
+
+Concept 2 (Product vs product), hook EN: "Three pairs of leggings vs. one of these" — She peels off layers, then puts on one pair and walks out.
+
+Riscuri: Old, very widely sold product: nothing new about it, only demand. Sizes and skin tones mean many variants and returns. Skews younger than our buyer unless the video shows a woman of 40.
+
+Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 7 / 6 / 10 / 7
+
+
+## 2. USB Heated Shawl — scor 36/50 — cerere dovedită (Meta ads / TikTok Shop)
+
+Ce e: Soft fleece shawl with a heating panel, plugged into a power bank or USB. Three heat levels, worn over the shoulders or as a lap blanket.
+
+Potențial: The biggest gap between ad price and supplier price in this round: sold at $89.99 in ads, $15 to $24 at the supplier. It is the same buyer as our heated robes.
+
+Link AliExpress: [507 sold, 4.9, recent](https://www.aliexpress.us/item/3256813310596223.html) · [566 sold, 4.9](https://www.aliexpress.us/item/3256810098928607.html) · [193 sold, 4.9, recent](https://www.aliexpress.us/item/3256813376657716.html)
+
+Dovadă de cerere: Meta ads, 29 Nov to 1 Dec: 365 active ads for one heated shawl at $89.99, 13 new in a day.
+
+Concept 1 (Problem → solution), hook EN: "My husband keeps the house at 64. I stopped arguing." — She shivers on the couch, plugs the shawl into a power bank, wraps up, he looks at the thermostat confused.
+
+Concept 2 (Gifting reaction), hook EN: "I gave my mom this. She has not taken it off since Sunday." — Mom opens it, feels the warmth come through, pulls it tighter.
+
+Riscuri: Heated products are already crowded in our product finder, and 365 ads means others are spending on it. Needs a power bank that is usually not included. Electrical item: certification and returns. Only say 'warm', never a health benefit.
+
+Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 6 / 7 / 8 / 7
+
+
+## 3. Bible Verse Jar — scor 35/50 — cerere dovedită (Meta ads / TikTok Shop)
+
+Ce e: Small jar filled with rolled or folded cards, each with a verse for a mood: 'Read me when you feel…'.
+
+Potențial: The largest ad count in the whole scan. $4 to $7 at the supplier, with 1,000+ orders on two listings.
+
+Link AliExpress: [1,000+ sold, 5.0](https://www.aliexpress.us/item/3256810334502407.html) · [1,000+ sold, 4.6](https://www.aliexpress.us/item/3256808536801508.html) · [Glass jar, 919 sold](https://www.aliexpress.us/item/3256808734196128.html)
+
+Dovadă de cerere: Meta ads, 29 Nov to 1 Dec: 843 active ads for a 90-day Bible-verse jar sold at about 24 euros.
+
+Concept 1 (Gifting reaction), hook EN: "My mom opens one every morning with her coffee" — Mom at the kitchen table, takes a card, reads it, puts it on the fridge.
+
+Concept 2 (Story), hook EN: "I gave this to a friend going through chemo" — She hands the jar over without a word; the friend reads the first card and takes her hand.
+
+Riscuri: Sold for about $25 in ads, so $39.99 needs a real bundle. Many advertisers already. Ads call it 'handmade', which we cannot say about a supplier product. Faith content must be respectful; some jars are glass.
+
+Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 4 / 7 / 8 / 8
+
+
+## 4. Tummy-Control Bodysuit — scor 34/50 — cerere dovedită (Meta ads / TikTok Shop)
+
+Ce e: Seamless shaping bodysuit worn under clothes, with a snap or zip opening.
+
+Potențial: The best-selling womenswear item on TikTok Shop that week. $4 to $8 at the supplier.
+
+Link AliExpress: [10,000+ sold](https://www.aliexpress.us/item/3256808473981620.html) · [3,000+ sold, 4.9](https://www.aliexpress.us/item/3256810042625339.html) · [Recent, 1,000+ sold](https://www.aliexpress.us/item/3256813057533898.html)
+
+Dovadă de cerere: TikTok Shop US, week of 16 to 22 Nov: 37,072 units for the top tummy-control bodysuit at $25 to $39; a second one at 9,432.
+
+Concept 1 (Problem → solution), hook EN: "The dress fit in the store. Then I sat down." — She tugs at a dress in the mirror, puts the bodysuit on under it, smooths the dress once and leaves.
+
+Concept 2 (Do NOT let… see this), hook EN: "Do NOT let your sister see this before the wedding" — Two women getting ready, one notices how the other's dress sits.
+
+Riscuri: Shapewear is already crowded in our product finder. Sizes cause returns. We may show how clothes sit, never a body 'before and after' and never a slimming claim. Showing underwear can trip the video tools' filters.
+
+Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 6 / 8 / 7
+
+
+## 5. Cordless Hair Straightening Brush — scor 34/50 — cerere dovedită (Meta ads / TikTok Shop)
+
+Ce e: Small rechargeable heated brush that smooths hair as you brush, with a temperature display.
+
+Potențial: Visible result in one pass, and recent listings at $31 already have 261 orders at 5.0.
+
+Link AliExpress: [Recent, 261 sold, 5.0](https://www.aliexpress.us/item/3256813390329864.html) · [4,000+ sold, 4.9](https://www.aliexpress.us/item/3256810343729940.html)
+
+Dovadă de cerere: Meta ads, 29 Nov to 1 Dec: a 2-in-1 cordless mini straightening brush at $29.99, 32 active ads, 14 new in a day. TikTok Shop Black Friday: a blow-dryer brush at about $180 sold 4,466 units.
+
+Concept 1 (Day 1 vs now), hook EN: "My hair at 6:50. My hair at 6:53." — Frizz in the bathroom mirror, three passes, done. Timer on screen with the real time.
+
+Concept 2 (Gifting reaction), hook EN: "My daughter stole it the first morning" — Mom uses it, teenage daughter takes it out of her hand.
+
+Riscuri: Hair tools are already in our product finder. The result must be the real one on that hair type. Heated battery product: safety and shipping limits. One recent listing mentions 'red light therapy', a claim we do not repeat.
+
+Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 6 / 9 / 6
+
+
+## 6. Plush Pet Sofa Cover — scor 34/50 — cerere dovedită (Meta ads / TikTok Shop)
+
+Ce e: Thick, soft rectangular pad that covers the pet's side of the couch or bed.
+
+Potențial: Already sold at exactly our price point in ads, for $5 to $9 at the supplier. Dog moms.
+
+Link AliExpress: [Pet version, 2,000+ sold](https://www.aliexpress.us/item/3256810419674874.html)
+
+Dovadă de cerere: Meta ads, 29 Nov to 1 Dec: a plush pet sofa cover at $39.99, 81 active ads.
+
+Concept 1 (Problem → solution), hook EN: "I gave up. The couch is his. But now it is washable." — Hair-covered cushion, she lays the cover down, the dog lies on it at once.
+
+Concept 2 (Do NOT let… see this), hook EN: "Do NOT let a dog mom with a white couch see this" — Muddy paws heading for the sofa, cut to the cover.
+
+Riscuri: Plain product with little to look at; the dog carries the video. Easy for buyers to find cheaper. Generic pet beds are crowded.
+
+Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 5 / 8 / 8 / 6
+
+
+## 7. Hands-Free Neck Light — scor 32/50 — cerere dovedită (Meta ads / TikTok Shop)
+
+Ce e: Flexible light worn around the neck with two small lamps that point at the book or the knitting.
+
+Potențial: Just starting on ads, and it has 3,000+ orders at the supplier for $3 to $6. Made for women who knit, crochet or read in bed.
+
+Link AliExpress: [3,000+ sold, 4.9](https://www.aliexpress.us/item/3256807958547773.html) · [2,000+ sold, 4.9](https://www.aliexpress.us/item/3256810099244500.html)
+
+Dovadă de cerere: Meta ads, 29 Nov to 1 Dec: a hands-free neck light for knitting and reading at $24.99, 10 active ads, 8 new in a day.
+
+Concept 1 (Problem → solution), hook EN: "He wanted the lights off. I wanted one more chapter." — Dark bedroom, husband asleep, a small pool of light on her book.
+
+Concept 2 (Do NOT let… see this), hook EN: "Do NOT let a crocheter see this" — Hands working yarn at night on the couch, every stitch lit.
+
+Riscuri: Cheap and old on AliExpress, so buyers can find it for $5. Below our $38.99 rule unless sold as two.
+
+Scor (emoție / exagerare / reacție / fără sunet / comentarii): 6 / 5 / 6 / 9 / 6
+
+
+## 8. Waterproof Slip-On Winter Boots — scor 31/50 — cerere dovedită (Meta ads / TikTok Shop)
+
+Ce e: Warm lined winter boots with a waterproof upper, made to pull on without bending down to lace.
+
+Potențial: Sold at $79.95 in ads against $11 to $26 at the supplier. Easy-on matters to women over 45.
+
+Link AliExpress: [1,000+ sold, 4.9, $25.88](https://www.aliexpress.us/item/3256809439221633.html) · [2,000+ sold, 4.7](https://www.aliexpress.us/item/3256807443496332.html)
+
+Dovadă de cerere: Meta ads, 29 Nov to 1 Dec: 77 active ads for women's waterproof slip-on winter boots at $79.95, 13 new in a day; a second advertiser at 40 ads.
+
+Concept 1 (Problem → solution), hook EN: "I stopped dreading the driveway" — Icy steps, old boots slipping, then she steps into these without sitting down and walks to the mailbox.
+
+Concept 2 (Product vs product), hook EN: "Ten minutes of laces vs. this" — Her struggling on the hallway bench, then one pull.
+
+Riscuri: Shoe sizes mean returns, the hardest product type in our playbooks. Grip on ice cannot be promised. Winter only.
+
+Scor (emoție / exagerare / reacție / fără sunet / comentarii): 6 / 6 / 5 / 8 / 6
+
+
+## 9. Knit Zip-Up Cardigan — scor 30/50 — cerere dovedită (Meta ads / TikTok Shop)
+
+Ce e: Loose knitted cardigan with a high collar and a zip, in stripes or jacquard patterns.
+
+Potențial: The one clothing item on AliExpress selling in the thousands at a normal price, not at $3.
+
+Link AliExpress: [2,000+ sold, 4.9](https://www.aliexpress.us/item/3256812924777310.html) · [Jacquard, 5,000+ sold](https://www.aliexpress.us/item/3256811400972523.html)
+
+Dovadă de cerere: AliExpress: 2,000+ orders at $31.95 on a listing a few months old, and 5,000+ on a similar zip cardigan at $31.71. TikTok Shop US, week of 16 to 22 Nov: an oversized knit sweater sold 9,748 units.
+
+Concept 1 (Store find), hook EN: "I went in for socks. I left wearing this." — Generic shop rail, she tries it over her coat, keeps it on.
+
+Concept 2 (Do NOT let… see this), hook EN: "Do NOT let your mom see this, she will take it" — Daughter wearing it, mom feels the sleeve, next shot mom is wearing it.
+
+Riscuri: Clothing means sizes, colours and returns. The supplier photo shows a young model; the cut must suit a woman of 40. Margin is thinner than on the other items.
+
+Scor (emoție / exagerare / reacție / fără sunet / comentarii): 6 / 5 / 5 / 8 / 6
+
+
+## 10. Wireless 'Jelly' Bra — scor 29/50 — cerere dovedită (Meta ads / TikTok Shop)
+
+Ce e: Seamless bra with no wire and a soft gel-like support band.
+
+Potențial: Second best-selling womenswear item on TikTok Shop that week, and comfort matters more after 40.
+
+Link AliExpress: [4,000+ sold, 4.7](https://www.aliexpress.us/item/3256811367186715.html) · [2,000+ sold](https://www.aliexpress.us/item/3256807307374262.html)
+
+Dovadă de cerere: TikTok Shop US, week of 16 to 22 Nov: 26,945 units for a wireless jelly bra at about $16; 3-packs at $28 to $31 sold 8,878.
+
+Concept 1 (Problem → solution), hook EN: "First thing I do when I get home. Not anymore." — She walks in, reaches for the clasp out of habit, stops, shrugs, starts cooking.
+
+Concept 2 (Product vs product), hook EN: "The wire that has been stabbing me since 1998 vs. this" — Old bra with a wire poking out on the table next to the new one.
+
+Riscuri: Sizes are the whole problem: wrong fit means returns. Hard to film with our tools, which block bare skin in underwear. Posture bras are already in our product finder.
+
+Scor (emoție / exagerare / reacție / fără sunet / comentarii): 6 / 5 / 5 / 7 / 6
+
+
+## 11. Name-and-Face Collar Projector — scor 43/50 — bază de nișat custom
 
 Ce e: Small light on the dog's collar that projects the dog's own face and name onto the pavement during a night walk.
 
@@ -101,7 +301,7 @@ Riscuri: No orders and no ratings. The listing photo is computer-made, so the re
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 9 / 7 / 8 / 10 / 9
 
 
-## 2. Clip-On LED Wing Light — scor 42/50 — bază de nișat custom
+## 12. Clip-On LED Wing Light — scor 42/50 — bază de nișat custom
 
 Ce e: Small light that clips to a dog collar, horse tack, a runner's belt or a bike and throws a pair of glowing wings on the ground behind.
 
@@ -124,7 +324,7 @@ Riscuri: Every listing photo is computer-made, and one carries an AI watermark: 
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 8 / 8 / 10 / 8
 
 
-## 3. Light-Up Inflatable Dog (5 ft) — scor 41/50 — bază de nișat custom
+## 13. Light-Up Inflatable Dog (5 ft) — scor 41/50 — bază de nișat custom
 
 Ce e: LED yard inflatable of a sitting golden retriever in a Santa hat with a gift box.
 
@@ -145,7 +345,7 @@ Riscuri: Other sellers list a dachshund and a pug, so breeds do exist, but each 
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 7 / 8 / 10 / 8
 
 
-## 4. Highland Cow Light-Up Inflatable (5 ft) — scor 40/50 — bază de nișat custom
+## 14. Highland Cow Light-Up Inflatable (5 ft) — scor 40/50 — bază de nișat custom
 
 Ce e: LED yard inflatable of a highland cow in a Santa hat holding a small tree and a candy cane.
 
@@ -168,7 +368,7 @@ Riscuri: One listing, no orders. Christmas-only as it stands, and the window clo
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 7 / 7 / 10 / 8
 
 
-## 5. Car Alarm Clock With Engine Sound — scor 38/50 — bază de nișat custom
+## 15. Car Alarm Clock With Engine Sound — scor 38/50 — bază de nișat custom
 
 Ce e: Model car that is an alarm clock: display in the windscreen, engine sound, doors open, remote. Some versions spray mist.
 
@@ -191,7 +391,7 @@ Riscuri: The body in the photo copies a real sports car, so only a generic shape
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 8 / 7 / 9 / 7
 
 
-## 6. Dog Door Hanger With Lit Paw and Icicles — scor 37/50 — bază de nișat custom
+## 16. Dog Door Hanger With Lit Paw and Icicles — scor 37/50 — bază de nișat custom
 
 Ce e: Golden retriever figure in a Santa hat that hangs on the front door, with a glowing paw and lit icicles under it.
 
@@ -212,7 +412,7 @@ Riscuri: One seller and no orders. The listing was described to me as a projecto
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 6 / 7 / 9 / 7
 
 
-## 7. Personalised Pet Memorial Stone — scor 35/50 — bază de nișat custom
+## 17. Personalised Pet Memorial Stone — scor 35/50 — bază de nișat custom
 
 Ce e: Heart-shaped stone for the garden with the pet's photo, name, dates, angel wings and paw prints.
 
@@ -235,7 +435,7 @@ Riscuri: Grief is the subject, so the tone must stay gentle and nothing is exagg
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 9 / 4 / 7 / 8 / 7
 
 
-## 8. Glowing Animal Yard Statue — scor 35/50 — bază de nișat custom
+## 18. Glowing Animal Yard Statue — scor 35/50 — bază de nișat custom
 
 Ce e: Animal figure covered in warm lights for the yard. The photo shows a horse.
 
@@ -258,7 +458,7 @@ Riscuri: The newest listing is about three weeks old, not this week. No custom w
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 6 / 10 / 6
 
 
-## 9. Motorcycle Alarm Clock — scor 33/50 — bază de nișat custom
+## 19. Motorcycle Alarm Clock — scor 33/50 — bază de nișat custom
 
 Ce e: Battery alarm clock shaped like a red motorcycle, clock face in the rear wheel.
 
@@ -279,7 +479,7 @@ Riscuri: It only tells the time: nothing moves or lights up, so it is weak on sc
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 6 / 6 / 6 / 9 / 6
 
 
-## 10. Hand-Crank Music Box With Your Own Song — scor 32/50 — bază de nișat custom
+## 20. Hand-Crank Music Box With Your Own Song — scor 32/50 — bază de nișat custom
 
 Ce e: Wooden box with a brass movement that plays a song punched into a paper strip when you turn the handle. The song can be chosen.
 
@@ -302,7 +502,7 @@ Riscuri: Needs sound to be understood. Custom songs mean a wait and a supplier w
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 5 / 8 / 4 / 7
 
 
-## 11. LED Neon Shape Sign — scor 31/50 — bază de nișat custom
+## 21. LED Neon Shape Sign — scor 31/50 — bază de nișat custom
 
 Ce e: USB neon-style sign in the shape of an object. The newest one is a bowl of noodles.
 
@@ -323,7 +523,7 @@ Riscuri: Neon signs are an old, crowded product; only the shapes are new. Weak e
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 6 / 5 / 5 / 10 / 5
 
 
-## 12. Embroidered Name Robe — scor 30/50 — bază de nișat custom
+## 22. Embroidered Name Robe — scor 30/50 — bază de nișat custom
 
 Ce e: Terry bathrobe with a name, text or logo embroidered on the chest or back. Sold as couples sets.
 
@@ -344,7 +544,7 @@ Riscuri: Plain robes are an old product. The idea here is the name on our own ro
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 6 / 5 / 6 / 7 / 6
 
 
-## 13. Christmas Sleigh Pet Bed — scor 44/50 — val nou de listări
+## 23. Christmas Sleigh Pet Bed — scor 44/50 — val nou de listări
 
 Ce e: Plush pet bed shaped like Santa's sleigh, for cats and small dogs. Washable cover, non-slip base.
 
@@ -361,7 +561,7 @@ Riscuri: Little order proof yet. Walmart sellers list similar beds at $13 to $35
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 9 / 8 / 9 / 9 / 9
 
 
-## 14. Electric Cat Whack-a-Mole Toy — scor 42/50 — val nou de listări
+## 24. Electric Cat Whack-a-Mole Toy — scor 42/50 — val nou de listări
 
 Ce e: Rechargeable box with 6 holes. Feather tassels pop up at random and the cat smacks them.
 
@@ -380,7 +580,7 @@ Riscuri: Cheap item, so $39.99 needs a bundle. Two listings are rated under 4.5.
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 7 / 10 / 9 / 8
 
 
-## 15. Pet Christmas Tree Costume — scor 42/50 — val nou de listări
+## 25. Pet Christmas Tree Costume — scor 42/50 — val nou de listări
 
 Ce e: Green hooded cape with pom-poms and a star on the hood that turns a cat or small dog into a little Christmas tree. A red Santa version exists.
 
@@ -397,7 +597,7 @@ Riscuri: Very cheap item and pet costumes are an old category; only this design 
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 7 / 9 / 10 / 8
 
 
-## 16. Giraffe Automatic Rope Cat Teaser — scor 42/50 — val nou de listări
+## 26. Giraffe Automatic Rope Cat Teaser — scor 42/50 — val nou de listări
 
 Ce e: Tall giraffe-shaped machine that sticks to a door and throws a rope out, then reels it back, over and over. Rechargeable.
 
@@ -416,7 +616,7 @@ Riscuri: Cheap, so a set is needed for $39.99. Older door-hanging string toys al
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 7 / 10 / 9 / 8
 
 
-## 17. Lying Santa Roof Inflatable (8 to 12 ft) — scor 41/50 — val nou de listări
+## 27. Lying Santa Roof Inflatable (8 to 12 ft) — scor 41/50 — val nou de listări
 
 Ce e: Giant LED inflatable Santa lying on his side with sunglasses and a drink, for the garage roof or lawn. Up to 3.6 m.
 
@@ -433,7 +633,7 @@ Riscuri: The only rating shown is 4.4, under our 4.5 rule. Low orders so far. Bu
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 9 / 7 / 10 / 8
 
 
-## 18. Stacked Santa, Reindeer and Snowman Inflatable (7.8 ft) — scor 39/50 — val nou de listări
+## 28. Stacked Santa, Reindeer and Snowman Inflatable (7.8 ft) — scor 39/50 — val nou de listări
 
 Ce e: 2.4 m LED yard inflatable: Santa sitting on a reindeer sitting on an upside-down snowman.
 
@@ -450,7 +650,7 @@ Riscuri: Bulky. Shipping cost and days not verified. Inflatables as a category a
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 8 / 7 / 10 / 7
 
 
-## 19. Christmas Magic Trail Wall Light — scor 37/50 — val nou de listări
+## 29. Christmas Magic Trail Wall Light — scor 37/50 — val nou de listări
 
 Ce e: Glowing winding track that hangs on the wall with a small Christmas train on it. Some versions show Santa's sleigh and reindeer.
 
@@ -469,7 +669,7 @@ Riscuri: Clone listings at $6 to $9 are rated 1 to 3 stars, so the supplier must
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 7 / 6 / 9 / 7
 
 
-## 20. Santa in a Hot Cocoa Mug Inflatable (6 ft) — scor 35/50 — val nou de listări
+## 30. Santa in a Hot Cocoa Mug Inflatable (6 ft) — scor 35/50 — val nou de listări
 
 Ce e: LED yard inflatable of a Santa-face cocoa mug with a gingerbread man and a marshmallow on top.
 
@@ -486,7 +686,7 @@ Riscuri: Bulky, shipping not verified. Second listing has no rating.
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 7 / 6 / 9 / 6
 
 
-## 21. Christmas Squishy Surprise Box — scor 35/50 — val nou de listări
+## 31. Christmas Squishy Surprise Box — scor 35/50 — val nou de listări
 
 Ce e: Display box of soft squeeze toys with Santa, snowman and elk faces. Titles call them dumpling squishies in a steamer box; the photo shows a surprise box.
 
@@ -503,7 +703,7 @@ Riscuri: Ratings are mixed, so quality varies by seller. Tiny unit price. The au
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 7 / 8 / 7
 
 
-## 22. LED Starburst Christmas Ball (30 or 50 cm) — scor 34/50 — val nou de listări
+## 32. LED Starburst Christmas Ball (30 or 50 cm) — scor 34/50 — val nou de listări
 
 Ce e: Large hanging ball that lights up like a frozen firework, with snowflakes inside.
 
@@ -520,7 +720,7 @@ Riscuri: No rating shown on either listing. Similar starburst lights exist as ga
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 6 / 9 / 6
 
 
-## 23. Lighted Musical Village House With Skaters — scor 33/50 — val nou de listări
+## 33. Lighted Musical Village House With Skaters — scor 33/50 — val nou de listări
 
 Ce e: Tabletop snow village house with lights, music and small figures skating in a circle.
 
@@ -537,7 +737,7 @@ Riscuri: Lighted villages are an old US category; only this model is fresh. Musi
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 6 / 8 / 6
 
 
-## 24. Recordable Christmas Tree Message Bottle — scor 33/50 — val nou de listări
+## 34. Recordable Christmas Tree Message Bottle — scor 33/50 — val nou de listări
 
 Ce e: Small bottle ornament with a snowy tree inside and a voice recorder: record a message, press to play it back.
 
@@ -554,7 +754,7 @@ Riscuri: Needs sound to be understood. One title says glass, so breakage is a ri
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 9 / 5 / 8 / 4 / 7
 
 
-## 25. Glowing Crochet Door Strands — scor 33/50 — val nou de listări
+## 35. Glowing Crochet Door Strands — scor 33/50 — val nou de listări
 
 Ce e: Long lighted hanging strands topped with a crochet-look Santa, snowman, reindeer or gingerbread figure, for the front door or wall.
 
@@ -571,7 +771,7 @@ Riscuri: Copies are rated 1 to 3.2, which suggests they do not match the photo: 
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 5 / 9 / 6
 
 
-## 26. Snowman Magic Fountain Light — scor 31/50 — val nou de listări
+## 36. Snowman Magic Fountain Light — scor 31/50 — val nou de listări
 
 Ce e: Snowman garden stake holding a glowing ball, with strands of light pouring down like a fountain. Solar.
 
@@ -588,7 +788,7 @@ Riscuri: Low order counts. Solar brightness in winter is unknown. Weakest emotio
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 6 / 6 / 5 / 9 / 5
 
 
-## 27. Christmas Tree Cat Tower With Caves — scor 40/50 — foarte nou, aproape fără comenzi
+## 37. Christmas Tree Cat Tower With Caves — scor 40/50 — foarte nou, aproape fără comenzi
 
 Ce e: Cat tower shaped like a Christmas tree, with two round caves the cat sits in and a scratching trunk.
 
@@ -605,7 +805,7 @@ Riscuri: No orders shown on any listing. Size and weight unclear; the big versio
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 7 / 8 / 9 / 8
 
 
-## 28. Campfire Friends Inflatable (8 to 10 ft) — scor 40/50 — foarte nou, aproape fără comenzi
+## 38. Campfire Friends Inflatable (8 to 10 ft) — scor 40/50 — foarte nou, aproape fără comenzi
 
 Ce e: LED yard inflatable of Santa, a polar bear, a reindeer and a dog sitting round a glowing campfire with mugs in hand.
 
@@ -622,7 +822,7 @@ Riscuri: No orders and no ratings at all. Large and heavy to ship, and expensive
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 8 / 7 / 10 / 8
 
 
-## 29. Tornado Vortex Lamp — scor 39/50 — foarte nou, aproape fără comenzi
+## 39. Tornado Vortex Lamp — scor 39/50 — foarte nou, aproape fără comenzi
 
 Ce e: Desk lamp with a column of water in which a spinning tornado is lit by colour-changing LEDs. About 35 cm, USB or battery.
 
@@ -641,7 +841,7 @@ Riscuri: Almost no orders, so no proof of demand. Unclear whether the tube is gl
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 7 / 7 / 10 / 7
 
 
-## 30. Dog Tissue Box Snuffle Toy — scor 39/50 — foarte nou, aproape fără comenzi
+## 40. Dog Tissue Box Snuffle Toy — scor 39/50 — foarte nou, aproape fără comenzi
 
 Ce e: Fabric tissue box with cloth tissues that hide treats. The dog pulls them out one by one.
 
@@ -660,7 +860,7 @@ Riscuri: Cheap item, around for several months already. Works only as a set.
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 7 / 9 / 9 / 7
 
 
-## 31. Cardinal Memorial Light — scor 38/50 — foarte nou, aproape fără comenzi
+## 41. Cardinal Memorial Light — scor 38/50 — foarte nou, aproape fără comenzi
 
 Ce e: Glowing arrangement of LED candles with red cardinals and a small plaque that reads 'When cardinals appear, loved ones are near'.
 
@@ -683,7 +883,7 @@ Riscuri: No orders yet. The photo has frosted pine and pinecones, so it can read
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 9 / 5 / 8 / 8 / 8
 
 
-## 32. Clamp-On Desk Cat Bed — scor 38/50 — foarte nou, aproape fără comenzi
+## 42. Clamp-On Desk Cat Bed — scor 38/50 — foarte nou, aproape fără comenzi
 
 Ce e: Plush cat bed on an arm that clamps to the edge of a desk, no drilling. Newer versions turn 360 degrees and adjust in height.
 
@@ -702,7 +902,7 @@ Riscuri: The type is not brand new: older listings have 1,000+ orders. Only the 
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 6 / 8 / 9 / 7
 
 
-## 33. Duck Pedal Treat Dispenser — scor 38/50 — foarte nou, aproape fără comenzi
+## 43. Duck Pedal Treat Dispenser — scor 38/50 — foarte nou, aproape fără comenzi
 
 Ce e: Duck-shaped feeder: the cat or dog presses the pedal and treats drop out.
 
@@ -719,7 +919,7 @@ Riscuri: No orders shown. A similar duck dispenser with a new listing number sho
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 9 / 9 / 7
 
 
-## 34. Snowman Icicle Railing Light — scor 38/50 — foarte nou, aproape fără comenzi
+## 44. Snowman Icicle Railing Light — scor 38/50 — foarte nou, aproape fără comenzi
 
 Ce e: Glowing snowman figure that sits on a porch or balcony railing with lit icicles hanging below it. About 1 m tall with the icicles.
 
@@ -738,7 +938,7 @@ Riscuri: Listing photos look rendered, so the real glow and size need a sample. 
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 7 / 6 / 10 / 7
 
 
-## 35. Christmas Tree With Legs — scor 38/50 — foarte nou, aproape fără comenzi
+## 45. Christmas Tree With Legs — scor 38/50 — foarte nou, aproape fără comenzi
 
 Ce e: Small decorated tree with a curled top that stands on two legs in red boots. Sold as a DIY light-up piece in two sizes.
 
@@ -755,7 +955,7 @@ Riscuri: The curled-top tree style is close to a well-known Christmas film look,
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 7 / 6 / 10 / 7
 
 
-## 36. Dog-Shaped Fur Keepsake Box With Name — scor 37/50 — foarte nou, aproape fără comenzi
+## 46. Dog-Shaped Fur Keepsake Box With Name — scor 37/50 — foarte nou, aproape fără comenzi
 
 Ce e: Small wooden box cut in the shape of a dog, with the name on a clear window, made to keep a lock of the pet's fur.
 
@@ -778,7 +978,7 @@ Riscuri: One listing, no orders. Every order needs the name, so messages and a l
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 9 / 4 / 8 / 8 / 8
 
 
-## 37. Flower and Cloud Cat Tower (72 in) — scor 37/50 — foarte nou, aproape fără comenzi
+## 47. Flower and Cloud Cat Tower (72 in) — scor 37/50 — foarte nou, aproape fără comenzi
 
 Ce e: Tall pink cat tower with flower and cloud-shaped platforms, condos and a hammock.
 
@@ -795,7 +995,7 @@ Riscuri: Large and heavy: shipping cost can eat the margin, and returns are pain
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 8 / 9 / 7
 
 
-## 38. Christmas Village Projection Centerpiece — scor 37/50 — foarte nou, aproape fără comenzi
+## 48. Christmas Village Projection Centerpiece — scor 37/50 — foarte nou, aproape fără comenzi
 
 Ce e: Tabletop gingerbread village in a tree shape with a light inside that throws gingerbread men, candy canes and stars onto the walls and ceiling.
 
@@ -814,7 +1014,7 @@ Riscuri: The best-selling cheap copies are rated 1.5 and 2.0, which says the pro
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 7 / 7 / 9 / 6
 
 
-## 39. Remote-Control Blooming Rose Bouquet (building blocks) — scor 37/50 — foarte nou, aproape fără comenzi
+## 49. Remote-Control Blooming Rose Bouquet (building blocks) — scor 37/50 — foarte nou, aproape fără comenzi
 
 Ce e: Building-block rose bouquet in a pot whose flowers open and close by remote, with a glow.
 
@@ -831,7 +1031,7 @@ Riscuri: One listing, no orders, no rating. The buyer has to build it. How the f
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 7 / 7 / 9 / 6
 
 
-## 40. Angel-Wing Pet Memorial Statue (solar) — scor 36/50 — foarte nou, aproape fără comenzi
+## 50. Angel-Wing Pet Memorial Statue (solar) — scor 36/50 — foarte nou, aproape fără comenzi
 
 Ce e: Garden statue of a pet asleep inside angel wings, with a small solar light that comes on at dusk.
 
@@ -850,7 +1050,7 @@ Riscuri: Listed four to five weeks ago, so not the newest. Resin can chip in tra
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 9 / 4 / 7 / 9 / 7
 
 
-## 41. Stained-Glass Style Block Lamp (2,365 pieces) — scor 36/50 — foarte nou, aproape fără comenzi
+## 51. Stained-Glass Style Block Lamp (2,365 pieces) — scor 36/50 — foarte nou, aproape fără comenzi
 
 Ce e: Table lamp in the classic stained-glass style that you build yourself from 2,365 small blocks. For adults.
 
@@ -869,7 +1069,7 @@ Riscuri: One seller, no orders, and expensive to test. Not confirmed from the ti
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 7 / 9 / 7
 
 
-## 42. Solar Santa Sleigh Light-Waterfall Stake — scor 36/50 — foarte nou, aproape fără comenzi
+## 52. Solar Santa Sleigh Light-Waterfall Stake — scor 36/50 — foarte nou, aproape fără comenzi
 
 Ce e: Garden stake about 70 cm tall with Santa's sleigh on top and strands of warm star lights pouring down from it. Solar.
 
@@ -886,7 +1086,7 @@ Riscuri: No proof yet. Solar brightness in winter is unknown and the listing pho
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 7 / 6 / 10 / 6
 
 
-## 43. Rotating Santa Sleigh Tree Topper — scor 36/50 — foarte nou, aproape fără comenzi
+## 53. Rotating Santa Sleigh Tree Topper — scor 36/50 — foarte nou, aproape fără comenzi
 
 Ce e: Lit star tree topper with Santa's sleigh and reindeer on an arm that circles the top of the tree, with music.
 
@@ -903,7 +1103,7 @@ Riscuri: Second-season product, not brand new, and still low volume after a year
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 7 / 7 / 9 / 6
 
 
-## 44. LED Fireplace Lantern — scor 35/50 — foarte nou, aproape fără comenzi
+## 54. LED Fireplace Lantern — scor 35/50 — foarte nou, aproape fără comenzi
 
 Ce e: Small lantern shaped like a fireplace with glowing logs and flickering LED flames. USB or batteries, touch switch.
 
@@ -922,7 +1122,7 @@ Riscuri: Cheap, so the price needs the larger version or a pair. It gives light 
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 6 / 10 / 6
 
 
-## 45. Butterfly Projection Lamp — scor 35/50 — foarte nou, aproape fără comenzi
+## 55. Butterfly Projection Lamp — scor 35/50 — foarte nou, aproape fără comenzi
 
 Ce e: Cylinder lamp with cut-out butterflies that throws them across the walls and ceiling. 16 colours, remote.
 
@@ -939,7 +1139,7 @@ Riscuri: The listing photo is computer-made, so the real pattern will be softer.
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 6 / 10 / 6
 
 
-## 46. Infinity Cube Lamp — scor 35/50 — foarte nou, aproape fără comenzi
+## 56. Infinity Cube Lamp — scor 35/50 — foarte nou, aproape fără comenzi
 
 Ce e: Clear acrylic cube lamp with layered mirrors that looks like an endless tunnel of light.
 
@@ -958,7 +1158,7 @@ Riscuri: The type has existed since earlier in 2026 and infinity mirrors are kno
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 6 / 10 / 6
 
 
-## 47. Valentine Squishy Box (24 pieces) — scor 35/50 — foarte nou, aproape fără comenzi
+## 57. Valentine Squishy Box (24 pieces) — scor 35/50 — foarte nou, aproape fără comenzi
 
 Ce e: Gift box of 24 small squeeze toys shaped like hearts, roses and sweets, sold as a Valentine countdown or surprise box.
 
@@ -975,7 +1175,7 @@ Riscuri: No orders at all yet. Cheap unit price. Several titles say 'for kids', 
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 7 / 8 / 7
 
 
-## 48. Copper-Look Bird Bath and Feeder With Hummingbirds — scor 34/50 — foarte nou, aproape fără comenzi
+## 58. Copper-Look Bird Bath and Feeder With Hummingbirds — scor 34/50 — foarte nou, aproape fără comenzi
 
 Ce e: Two-level bird bath and seed tray on a ground stake, with metal hummingbird and sunflower decorations.
 
@@ -992,7 +1192,7 @@ Riscuri: The $12 price looks too low for the size shown and may be an opening of
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 5 / 7 / 9 / 6
 
 
-## 49. Gingerbread House Music Box With Train — scor 33/50 — foarte nou, aproape fără comenzi
+## 59. Gingerbread House Music Box With Train — scor 33/50 — foarte nou, aproape fără comenzi
 
 Ce e: Lit gingerbread candy-store house that plays music, with a small train or gingerbread man turning inside.
 
@@ -1009,7 +1209,7 @@ Riscuri: Zero orders and no ratings. Resin or ceramic can break in transit. Very
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 6 / 8 / 6
 
 
-## 50. Auto-Blooming Flower Lamp With Date — scor 33/50 — foarte nou, aproape fără comenzi
+## 60. Auto-Blooming Flower Lamp With Date — scor 33/50 — foarte nou, aproape fără comenzi
 
 Ce e: Flower-shaped lamp on a wood base whose petals open by themselves, with a warm glow and a date display in the centre.
 
@@ -1026,7 +1226,7 @@ Riscuri: One listing, no orders. Petals are called 'crystal', which may mean gla
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 6 / 9 / 5
 
 
-## 51. Inflatable Gingerbread Man With Gift (8 ft) — scor 39/50 — listare nouă, un singur vânzător
+## 61. Inflatable Gingerbread Man With Gift (8 ft) — scor 39/50 — listare nouă, un singur vânzător
 
 Ce e: 2.4 m LED yard inflatable gingerbread man in a Santa hat holding a candy cane and a present.
 
@@ -1043,7 +1243,7 @@ Riscuri: A fresh listing with 5,000+ orders can be an older product listed again
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 8 / 7 / 10 / 7
 
 
-## 52. Pet Stairs With a Hidden Cave — scor 38/50 — listare nouă, un singur vânzător
+## 62. Pet Stairs With a Hidden Cave — scor 38/50 — listare nouă, un singur vânzător
 
 Ce e: Felt steps for small dogs and cats to reach the bed or sofa, with a hiding cave inside.
 
@@ -1062,7 +1262,7 @@ Riscuri: Plain pet stairs are an old category; the cave is the fresh part. Felt 
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 6 / 8 / 9 / 7
 
 
-## 53. Roller-Coaster Santa Train Music Box — scor 36/50 — listare nouă, un singur vânzător
+## 63. Roller-Coaster Santa Train Music Box — scor 36/50 — listare nouă, un singur vânzător
 
 Ce e: 32 cm tabletop loop track with a mini Santa train that runs the loop, with lights and 8 songs.
 
@@ -1079,7 +1279,7 @@ Riscuri: One seller and 17 orders: no proof yet. High supplier cost means a fail
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 7 / 7 / 9 / 6
 
 
-## 54. Santa Sleigh Flying Over a Snow Village (34 cm) — scor 34/50 — listare nouă, un singur vânzător
+## 64. Santa Sleigh Flying Over a Snow Village (34 cm) — scor 34/50 — listare nouă, un singur vânzător
 
 Ce e: Musical tabletop village with a Santa sleigh and reindeer that fly in a circle above the houses.
 
@@ -1096,7 +1296,7 @@ Riscuri: One seller, 37 orders. Moving parts can arrive broken.
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 6 / 6 / 8 / 6
 
 
-## 55. Cat Window Hammock With Wooden Frame — scor 34/50 — listare nouă, un singur vânzător
+## 65. Cat Window Hammock With Wooden Frame — scor 34/50 — listare nouă, un singur vânzător
 
 Ce e: Plush cat bed on a wooden frame that mounts at the window or beside the bed.
 
@@ -1113,7 +1313,7 @@ Riscuri: Window perches are sold everywhere; only this frame design is fresh. Ho
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 5 / 8 / 8 / 6
 
 
-## 56. LED Ferris Wheel Christmas Scene — scor 33/50 — listare nouă, un singur vânzător
+## 66. LED Ferris Wheel Christmas Scene — scor 33/50 — listare nouă, un singur vânzător
 
 Ce e: Tabletop Christmas fairground with a lit ferris wheel, carousel and tiny stalls.
 
@@ -1130,7 +1330,7 @@ Riscuri: No rating shown. Unclear whether the wheel really turns: the video may 
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 6 / 8 / 6
 
 
-## 57. 5 ft Snowman Inflatable With Rotating Lights — scor 32/50 — listare nouă, un singur vânzător
+## 67. 5 ft Snowman Inflatable With Rotating Lights — scor 32/50 — listare nouă, un singur vânzător
 
 Ce e: Indoor or outdoor inflatable snowman with coloured lights that turn inside it.
 
@@ -1147,7 +1347,7 @@ Riscuri: The $9.25 may be a promo price. Snowman inflatables are common; the rot
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 6 / 6 / 6 / 9 / 5
 
 
-## 58. Ceramic-Look Lit Tree With Train Base — scor 32/50 — listare nouă, un singur vânzător
+## 68. Ceramic-Look Lit Tree With Train Base — scor 32/50 — listare nouă, un singur vânzător
 
 Ce e: Tabletop lit Christmas tree with coloured bulbs and a small train turning around the base.
 
@@ -1164,7 +1364,7 @@ Riscuri: Ceramic breaks in transit. Lighted ceramic trees are an old US category
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 5 / 6 / 8 / 6
 
 
-## 59. Musical Carousel Tree With Climbing Santa — scor 31/50 — listare nouă, un singur vânzător
+## 69. Musical Carousel Tree With Climbing Santa — scor 31/50 — listare nouă, un singur vânzător
 
 Ce e: Tabletop carousel with a lit tree on top, turning figures and a Santa climbing a ladder.
 
@@ -1181,7 +1381,7 @@ Riscuri: Low orders and exactly 4.5. Close to the other village pieces, so test 
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 5 / 6 / 8 / 5
 
 
-## 60. Santa Riding the Dog Costume — scor 44/50 — deja cunoscut
+## 70. Santa Riding the Dog Costume — scor 44/50 — deja cunoscut
 
 Ce e: Dog outfit with a small Santa figure on the dog's back, so Santa rides when the dog runs.
 
@@ -1198,7 +1398,7 @@ Riscuri: Sold cheaply everywhere for years. Fails our price rule alone. Sizes ca
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 8 / 9 / 10 / 9
 
 
-## 61. Pop-Up Pre-Decorated Christmas Tree — scor 41/50 — deja cunoscut
+## 71. Pop-Up Pre-Decorated Christmas Tree — scor 41/50 — deja cunoscut
 
 Ce e: Flat collapsed tree that pulls up into a full tree with lights and ornaments already on it. 4 to 7 ft.
 
@@ -1217,7 +1417,7 @@ Riscuri: At least one brand already sells it with paid marketing and Walmart lis
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 9 / 7 / 10 / 8
 
 
-## 62. Felt Christmas Tree Cat House — scor 40/50 — deja cunoscut
+## 72. Felt Christmas Tree Cat House — scor 40/50 — deja cunoscut
 
 Ce e: Cone-shaped felt cat cave that looks like a small Christmas tree with pom-pom ornaments.
 
@@ -1234,7 +1434,7 @@ Riscuri: Sold by Walmart, Etsy (about $62) and Amazon ($49.88). Felt may arrive 
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 7 / 8 / 9 / 8
 
 
-## 63. Electric Climbing Santa (rope or ladder) — scor 36/50 — deja cunoscut
+## 73. Electric Climbing Santa (rope or ladder) — scor 36/50 — deja cunoscut
 
 Ce e: Small motorised Santa that climbs up and down a rope or a red ladder while music plays.
 
@@ -1251,7 +1451,7 @@ Riscuri: An old product. Thin margin, small motors break.
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 7 / 6 / 8 / 9 / 6
 
 
-## 64. 10 ft Sitting Santa Inflatable With Reindeer — scor 36/50 — deja cunoscut
+## 74. 10 ft Sitting Santa Inflatable With Reindeer — scor 36/50 — deja cunoscut
 
 Ce e: 3 m LED inflatable Santa sitting with a reindeer and gift box, for roof or yard.
 
@@ -1268,7 +1468,7 @@ Riscuri: Older listing, big-box stores sell similar ones. Heavy to ship.
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 6 / 9 / 6 / 9 / 6
 
 
-## 65. AI Talking Plush Pet — scor 35/50 — deja cunoscut
+## 75. AI Talking Plush Pet — scor 35/50 — deja cunoscut
 
 Ce e: Soft plush robot that listens and answers by voice over Wi-Fi. Several characters.
 
@@ -1285,7 +1485,7 @@ Riscuri: Hardest to film honestly: only answers the toy really gives. Needs Wi-F
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 8 / 6 / 8 / 5 / 8
 
 
-## 66. Inflatable Santa Climbing In Through the Window — scor 35/50 — deja cunoscut
+## 76. Inflatable Santa Climbing In Through the Window — scor 35/50 — deja cunoscut
 
 Ce e: LED inflatable Santa that hangs from a window or balcony so he looks like he is climbing in. 2 m and 3 m.
 
@@ -1302,7 +1502,7 @@ Riscuri: Lowe's, Target and Costway sell it for about $25 to $70.
 Scor (emoție / exagerare / reacție / fără sunet / comentarii): 6 / 8 / 6 / 9 / 6
 
 
-## 67. Plush Smart Hand Warmer — scor 31/50 — deja cunoscut
+## 77. Plush Smart Hand Warmer — scor 31/50 — deja cunoscut
 
 Ce e: Small rechargeable hand warmer in a soft plush cover with a temperature display.
 

@@ -4,6 +4,8 @@ OUT_MD, OUT_HTML, IMG = sys.argv[1], sys.argv[2], sys.argv[3]
 def U(k): return ("https://www.aliexpress.com/item/%s.html" if k.startswith("1005") else "https://www.aliexpress.us/item/%s.html") % k
 def P(n,img,fresh,tags,s,what,pot,cost,sold,rating,sell,links,concepts,risks):
     return dict(n=n,img=img,fresh=fresh,tags=tags,s=s,score=sum(s),what=what,pot=pot,cost=cost,sold=sold,rating=rating,sell=sell,links=links,concepts=concepts,risks=risks)
+def DM(evidence,p):
+    p["demand"]=evidence; return p
 def NP(custom,niches,p):
     p["custom"]=custom; p["niches"]=niches; return p
 D=[
@@ -306,6 +308,97 @@ NP("Highland cow now, listed in the last 5 days. Dog breeds exist from other sel
  [("Do NOT let… see this","Do NOT let a highland cow girl see this","She pulls into the driveway, the cow is glowing on the lawn, she stays in the car with her hands on her face."),
   ("3-2-1 reveal","3… 2… 1… he said no more cows in this house","Blower on, the cow rises outside the window. Technically not in the house.")],
  "One listing, no orders. Christmas-only as it stands, and the window closes in early December. Bulky to ship. Expensive to test.")),
+# ---------- proven demand on Meta ads / TikTok Shop (round 7, 2 Dec) ----------
+DM("Meta ads, 29 Nov to 1 Dec: 365 active ads for one heated shawl at $89.99, 13 new in a day.",
+ P("USB Heated Shawl","heatshawl.jpg","demand",[],[8,6,7,8,7],
+ "Soft fleece shawl with a heating panel, plugged into a power bank or USB. Three heat levels, worn over the shoulders or as a lap blanket.",
+ "The biggest gap between ad price and supplier price in this round: sold at $89.99 in ads, $15 to $24 at the supplier. It is the same buyer as our heated robes.",
+ "$14.99 to $23.99","566, 507, 431, 193","4.9 on the main ones, 3.9 and 4.2 on two cheap ones","$69 to $89",
+ [("507 sold, 4.9, recent","3256813310596223"),("566 sold, 4.9","3256810098928607"),("193 sold, 4.9, recent","3256813376657716")],
+ [("Problem → solution","My husband keeps the house at 64. I stopped arguing.","She shivers on the couch, plugs the shawl into a power bank, wraps up, he looks at the thermostat confused."),
+  ("Gifting reaction","I gave my mom this. She has not taken it off since Sunday.","Mom opens it, feels the warmth come through, pulls it tighter.")],
+ "Heated products are already crowded in our product finder, and 365 ads means others are spending on it. Needs a power bank that is usually not included. Electrical item: certification and returns. Only say 'warm', never a health benefit.")),
+DM("TikTok Shop US, week of 16 to 22 Nov: 22,322 and 21,613 units for the top two fleece-lined tights, sold at $10 to $28.",
+ P("Fleece-Lined 'Bare Leg' Tights","tights.jpg","demand",[],[7,7,6,10,7],
+ "Tights that look sheer like bare legs from outside and are lined with thick fleece inside.",
+ "The stretch-and-reveal shot (pull the top open, show the fleece) is a proven visual. Costs about $2 at the supplier.",
+ "$2.33 to $6.40","10,000+ on two listings, 4,000+ on a third","4.4 to 4.6","$39.99 for a 3-pack",
+ [("10,000+ sold, $2.33","3256806071247093"),("4,000+ sold","3256806011668933")],
+ [("Pattern interrupt","It is 28 degrees. Yes, those are my bare legs.","Woman in a skirt in the snow, friend stares, she pulls the waistband to show the fleece."),
+  ("Product vs product","Three pairs of leggings vs. one of these","She peels off layers, then puts on one pair and walks out.")],
+ "Old, very widely sold product: nothing new about it, only demand. Sizes and skin tones mean many variants and returns. Skews younger than our buyer unless the video shows a woman of 40.")),
+DM("TikTok Shop US, week of 16 to 22 Nov: 37,072 units for the top tummy-control bodysuit at $25 to $39; a second one at 9,432.",
+ P("Tummy-Control Bodysuit","bodysuit.jpg","demand",[],[7,6,6,8,7],
+ "Seamless shaping bodysuit worn under clothes, with a snap or zip opening.",
+ "The best-selling womenswear item on TikTok Shop that week. $4 to $8 at the supplier.",
+ "$4.10 to $8","10,000+, 5,000+, 3,000+","4.5 to 4.9","$39.99",
+ [("10,000+ sold","3256808473981620"),("3,000+ sold, 4.9","3256810042625339"),("Recent, 1,000+ sold","3256813057533898")],
+ [("Problem → solution","The dress fit in the store. Then I sat down.","She tugs at a dress in the mirror, puts the bodysuit on under it, smooths the dress once and leaves."),
+  ("Do NOT let… see this","Do NOT let your sister see this before the wedding","Two women getting ready, one notices how the other's dress sits.")],
+ "Shapewear is already crowded in our product finder. Sizes cause returns. We may show how clothes sit, never a body 'before and after' and never a slimming claim. Showing underwear can trip the video tools' filters.")),
+DM("TikTok Shop US, week of 16 to 22 Nov: 26,945 units for a wireless jelly bra at about $16; 3-packs at $28 to $31 sold 8,878.",
+ P("Wireless 'Jelly' Bra","jellybra.jpg","demand",[],[6,5,5,7,6],
+ "Seamless bra with no wire and a soft gel-like support band.",
+ "Second best-selling womenswear item on TikTok Shop that week, and comfort matters more after 40.",
+ "$2.50 to $8.19","4,000+, 2,000+, 2,000+","4.3 to 4.7","$39.99 for a 3-pack",
+ [("4,000+ sold, 4.7","3256811367186715"),("2,000+ sold","3256807307374262")],
+ [("Problem → solution","First thing I do when I get home. Not anymore.","She walks in, reaches for the clasp out of habit, stops, shrugs, starts cooking."),
+  ("Product vs product","The wire that has been stabbing me since 1998 vs. this","Old bra with a wire poking out on the table next to the new one.")],
+ "Sizes are the whole problem: wrong fit means returns. Hard to film with our tools, which block bare skin in underwear. Posture bras are already in our product finder.")),
+DM("Meta ads, 29 Nov to 1 Dec: 77 active ads for women's waterproof slip-on winter boots at $79.95, 13 new in a day; a second advertiser at 40 ads.",
+ P("Waterproof Slip-On Winter Boots","snowboots.jpg","demand",[],[6,6,5,8,6],
+ "Warm lined winter boots with a waterproof upper, made to pull on without bending down to lace.",
+ "Sold at $79.95 in ads against $11 to $26 at the supplier. Easy-on matters to women over 45.",
+ "$10.68 to $25.88","2,000+, 1,000+, 1,000+","4.7 to 4.9","$69 to $79",
+ [("1,000+ sold, 4.9, $25.88","3256809439221633"),("2,000+ sold, 4.7","3256807443496332")],
+ [("Problem → solution","I stopped dreading the driveway","Icy steps, old boots slipping, then she steps into these without sitting down and walks to the mailbox."),
+  ("Product vs product","Ten minutes of laces vs. this","Her struggling on the hallway bench, then one pull.")],
+ "Shoe sizes mean returns, the hardest product type in our playbooks. Grip on ice cannot be promised. Winter only.")),
+DM("Meta ads, 29 Nov to 1 Dec: 843 active ads for a 90-day Bible-verse jar sold at about 24 euros.",
+ P("Bible Verse Jar","biblejar.jpg","demand",[],[8,4,7,8,8],
+ "Small jar filled with rolled or folded cards, each with a verse for a mood: 'Read me when you feel…'.",
+ "The largest ad count in the whole scan. $4 to $7 at the supplier, with 1,000+ orders on two listings.",
+ "$4.33 to $6.59","1,000+, 1,000+, 919","4.6 to 5.0","$39.99 as a gift set of 2 or with a stand",
+ [("1,000+ sold, 5.0","3256810334502407"),("1,000+ sold, 4.6","3256808536801508"),("Glass jar, 919 sold","3256808734196128")],
+ [("Gifting reaction","My mom opens one every morning with her coffee","Mom at the kitchen table, takes a card, reads it, puts it on the fridge."),
+  ("Story","I gave this to a friend going through chemo","She hands the jar over without a word; the friend reads the first card and takes her hand.")],
+ "Sold for about $25 in ads, so $39.99 needs a real bundle. Many advertisers already. Ads call it 'handmade', which we cannot say about a supplier product. Faith content must be respectful; some jars are glass.")),
+DM("Meta ads, 29 Nov to 1 Dec: a hands-free neck light for knitting and reading at $24.99, 10 active ads, 8 new in a day.",
+ P("Hands-Free Neck Light","necklight.jpg","demand",[],[6,5,6,9,6],
+ "Flexible light worn around the neck with two small lamps that point at the book or the knitting.",
+ "Just starting on ads, and it has 3,000+ orders at the supplier for $3 to $6. Made for women who knit, crochet or read in bed.",
+ "$3.44 to $6.25","3,000+, 2,000+, 2,000+","4.8 to 4.9","$29.99, or $39.99 for two",
+ [("3,000+ sold, 4.9","3256807958547773"),("2,000+ sold, 4.9","3256810099244500")],
+ [("Problem → solution","He wanted the lights off. I wanted one more chapter.","Dark bedroom, husband asleep, a small pool of light on her book."),
+  ("Do NOT let… see this","Do NOT let a crocheter see this","Hands working yarn at night on the couch, every stitch lit.")],
+ "Cheap and old on AliExpress, so buyers can find it for $5. Below our $38.99 rule unless sold as two.")),
+DM("Meta ads, 29 Nov to 1 Dec: a 2-in-1 cordless mini straightening brush at $29.99, 32 active ads, 14 new in a day. TikTok Shop Black Friday: a blow-dryer brush at about $180 sold 4,466 units.",
+ P("Cordless Hair Straightening Brush","hairbrush.jpg","demand",[],[7,6,6,9,6],
+ "Small rechargeable heated brush that smooths hair as you brush, with a temperature display.",
+ "Visible result in one pass, and recent listings at $31 already have 261 orders at 5.0.",
+ "$8.08 to $36.12","4,000+ and 3,000+ on older ones; 277, 261, 218 on recent ones","4.4 to 5.0","$49.99 to $59.99",
+ [("Recent, 261 sold, 5.0","3256813390329864"),("4,000+ sold, 4.9","3256810343729940")],
+ [("Day 1 vs now","My hair at 6:50. My hair at 6:53.","Frizz in the bathroom mirror, three passes, done. Timer on screen with the real time."),
+  ("Gifting reaction","My daughter stole it the first morning","Mom uses it, teenage daughter takes it out of her hand.")],
+ "Hair tools are already in our product finder. The result must be the real one on that hair type. Heated battery product: safety and shipping limits. One recent listing mentions 'red light therapy', a claim we do not repeat.")),
+DM("Meta ads, 29 Nov to 1 Dec: a plush pet sofa cover at $39.99, 81 active ads.",
+ P("Plush Pet Sofa Cover","petsofa.jpg","demand",["pets"],[7,5,8,8,6],
+ "Thick, soft rectangular pad that covers the pet's side of the couch or bed.",
+ "Already sold at exactly our price point in ads, for $5 to $9 at the supplier. Dog moms.",
+ "$5.74 to $9.38","4,000+ on plush sofa covers; 2,000+ on the pet version","4.6 to 4.9","$39.99",
+ [("Pet version, 2,000+ sold","3256810419674874")],
+ [("Problem → solution","I gave up. The couch is his. But now it is washable.","Hair-covered cushion, she lays the cover down, the dog lies on it at once."),
+  ("Do NOT let… see this","Do NOT let a dog mom with a white couch see this","Muddy paws heading for the sofa, cut to the cover.")],
+ "Plain product with little to look at; the dog carries the video. Easy for buyers to find cheaper. Generic pet beds are crowded.")),
+DM("AliExpress: 2,000+ orders at $31.95 on a listing a few months old, and 5,000+ on a similar zip cardigan at $31.71. TikTok Shop US, week of 16 to 22 Nov: an oversized knit sweater sold 9,748 units.",
+ P("Knit Zip-Up Cardigan","zipcardigan.jpg","demand",[],[6,5,5,8,6],
+ "Loose knitted cardigan with a high collar and a zip, in stripes or jacquard patterns.",
+ "The one clothing item on AliExpress selling in the thousands at a normal price, not at $3.",
+ "$31.71 to $31.95","5,000+ and 2,000+","4.9","$59 to $69",
+ [("2,000+ sold, 4.9","3256812924777310"),("Jacquard, 5,000+ sold","3256811400972523")],
+ [("Store find","I went in for socks. I left wearing this.","Generic shop rail, she tries it over her coat, keeps it on."),
+  ("Do NOT let… see this","Do NOT let your mom see this, she will take it","Daughter wearing it, mom feels the sleeve, next shot mom is wearing it.")],
+ "Clothing means sizes, colours and returns. The supplier photo shows a young model; the cut must suit a woman of 40. Margin is thinner than on the other items.")),
 # ---------- not Christmas, for women 35+ (round 6, 26 Nov) ----------
 NP("Sold as a sympathy gift 'for Mom, Grandma'. Three sellers listed cardinal lights in the same week: a candle arrangement and two lit wreaths.",
  "A plaque with the loved one's name and dates; a hummingbird or butterfly version of the same saying; a pet version with a paw.",
@@ -579,7 +672,7 @@ P("Plush Smart Hand Warmer","10.jpg","known",[],[7,6,6,6,6],
  "Battery product. Heated items are already crowded in our product finder. Weakest on screen."),
 ]
 N=len(D)
-order={"niche":0,"wave":1,"early":2,"single":3,"known":4}
+order={"demand":0,"niche":1,"wave":2,"early":3,"single":4,"known":5}
 D.sort(key=lambda p:(order[p["fresh"]],-p["score"]))
 def lno(p):
     m=max(int(k)+(2251799813685248 if k.startswith("1005") else 0) for _,k in p["links"])
@@ -628,9 +721,9 @@ INV={
 def datauri(name):
     im=Image.open(os.path.join(IMG,name)).convert("RGB").resize((360,360),Image.LANCZOS)
     b=io.BytesIO(); im.save(b,"WEBP",quality=72); return "data:image/webp;base64,"+base64.b64encode(b.getvalue()).decode()
-DATE="26 Nov 2026"
-FR={"niche":"Custom niche base","wave":"Fresh wave","early":"Very new, no proof yet","single":"Fresh, one seller","known":"Already known"}
-FRRO={"niche":"bază de nișat custom","wave":"val nou de listări","early":"foarte nou, aproape fără comenzi","single":"listare nouă, un singur vânzător","known":"deja cunoscut"}
+DATE="2 Dec 2026"
+FR={"demand":"Proven demand","niche":"Custom niche base","wave":"Fresh wave","early":"Very new, no proof yet","single":"Fresh, one seller","known":"Already known"}
+FRRO={"demand":"cerere dovedită (Meta ads / TikTok Shop)","niche":"bază de nișat custom","wave":"val nou de listări","early":"foarte nou, aproape fără comenzi","single":"listare nouă, un singur vânzător","known":"deja cunoscut"}
 # ---------- markdown ----------
 md=[f"# Research AliExpress — {N} de produse, mai ales de Crăciun ({DATE})\n",
 "Board cu poze: https://claude.ai/artifact/8XheU6FkHoaHgTLPfzZ32N\n",
@@ -643,6 +736,7 @@ for i,p in enumerate(D,1):
     md.append(f"\n## {i}. {p['n']} — scor {p['score']}/50 — {FRRO[p['fresh']]}\n")
     md.append(f"Ce e: {p['what']}\n\nPotențial: {p['pot']}\n")
     md.append("Link AliExpress: "+" · ".join(f"[{t}]({U(k)})" for t,k in p['links'])+"\n")
+    if p.get("demand"): md.append(f"Dovadă de cerere: {p['demand']}\n")
     if p["n"] in INV: md.append(f"De inventat pe același principiu — Principiul: {INV[p['n']][0]} Produse noi: {INV[p['n']][1]} Pentru cine: {INV[p['n']][2]}\n")
     if p.get("niches"): md.append(f"Dovadă de custom: {p['custom']}\n\nVersiuni de nișă: {p['niches']}\n")
     for j,(f,h,v) in enumerate(p['concepts'],1): md.append(f"Concept {j} ({f}), hook EN: \"{h}\" — {v}\n")
@@ -662,13 +756,14 @@ for i,p in enumerate(D,1):
 <div class="hd"><div class="line"><span class="rank">{i}</span><div class="score"><strong>{p['score']}</strong><span>/50</span></div></div><h2>{e(p['n'])}</h2><div class="tags">{tags}</div><p class="what">{e(p['what'])}</p></div></div>
 <p class="row pot"><span class="lab">Potential</span>{e(p['pot'])}</p>
 <dl class="nums"><div><dt>Supplier price</dt><dd>{e(p['cost'])}</dd></div><div><dt>Orders</dt><dd>{e(p['sold'])}</dd></div><div><dt>Rating</dt><dd>{e(p['rating'])}</dd></div><div><dt>Our price</dt><dd>{e(p['sell'])}</dd></div><div><dt>Newest listing no.</dt><dd>{lno(p)}</dd></div></dl>
+{('<p class="row dm"><span class="lab">Demand evidence</span>'+e(p["demand"])+'</p>') if p.get("demand") else ''}
 {('<p class="row nv"><span class="lab">Custom evidence</span>'+e(p["custom"])+'</p><p class="row nv"><span class="lab">Niche versions</span>'+e(p["niches"])+'</p>') if p.get("niches") else ''}
 {('<div class="inv"><span class="lab">Invent next on the same principle</span><p><b>Principle.</b> '+e(INV[p["n"]][0])+'</p><p><b>New products.</b> '+e(INV[p["n"]][1])+'</p><p><b>Who to run it for.</b> '+e(INV[p["n"]][2])+'</p></div>') if p["n"] in INV else ''}
 <div class="hooks"><span class="lab">Concept ideas</span><ol>{con}</ol></div>
 <p class="row"><span class="lab">Risks</span>{e(p['risks'])}</p>
 <div class="links"><span class="lab">AliExpress listings</span>{links}</div>
 </article>''')
-ne=sum(p['fresh']=="early" for p in D); nn=sum(p['fresh']=="niche" for p in D); nw=sum(p['fresh']=="wave" for p in D); ns=sum(p['fresh']=="single" for p in D); nk=sum(p['fresh']=="known" for p in D)
+ne=sum(p['fresh']=="early" for p in D); nd=sum(p['fresh']=="demand" for p in D); nn=sum(p['fresh']=="niche" for p in D); nw=sum(p['fresh']=="wave" for p in D); ns=sum(p['fresh']=="single" for p in D); nk=sum(p['fresh']=="known" for p in D)
 page=f'''<title>AliExpress Christmas Board</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
@@ -707,7 +802,7 @@ h1{{font-family:var(--display);font-size:clamp(26px,4vw,38px);line-height:1.1;ma
 h2{{font:700 18px/1.2 var(--display);margin:0;text-wrap:balance}}
 .tags{{display:flex;flex-wrap:wrap;gap:6px}}
 .tag{{font-size:11.5px;font-weight:600;letter-spacing:.03em;padding:2px 8px;border-radius:4px;background:var(--soft);color:var(--muted)}}
-.f-wave{{color:var(--bg);background:var(--pine)}} .f-niche{{color:var(--bg);background:var(--berry)}} .inv{{border:1px dashed var(--gold);border-radius:8px;padding:8px 10px;font-size:13.5px;display:flex;flex-direction:column;gap:4px}} .nv{{background:var(--soft);border-radius:8px;padding:8px 10px}} .f-early{{color:var(--bg);background:var(--gold)}} .f-single{{color:var(--pine)}} .f-known{{color:var(--berry)}}
+.f-wave{{color:var(--bg);background:var(--pine)}} .f-demand{{color:var(--bg);background:var(--ink)}} .dm{{border-left:3px solid var(--pine);padding-left:10px}} .f-niche{{color:var(--bg);background:var(--berry)}} .inv{{border:1px dashed var(--gold);border-radius:8px;padding:8px 10px;font-size:13.5px;display:flex;flex-direction:column;gap:4px}} .nv{{background:var(--soft);border-radius:8px;padding:8px 10px}} .f-early{{color:var(--bg);background:var(--gold)}} .f-single{{color:var(--pine)}} .f-known{{color:var(--berry)}}
 .score{{white-space:nowrap;font-variant-numeric:tabular-nums}}
 .score strong{{font:700 24px/1 var(--display);color:var(--gold)}} .score span{{color:var(--muted);font-size:12px}}
 p{{margin:0}} .what{{color:var(--muted);font-size:13.5px}}
@@ -729,6 +824,7 @@ footer{{color:var(--muted);font-size:13px;max-width:86ch}}
 <div><div class="kicker">Product research · AliExpress · {DATE}</div><h1>{N} new products to test</h1></div>
 <p class="lede">Sorted by how new they are, then by score. Each card has the supplier photo, why it could work, and two concept ideas built on our method: a hook copied from a proven viral, then B-roll, then “Comment X for the link”. Every product is a hypothesis until our own pilot numbers come in.</p>
 <ul class="guide">
+<li><b>Proven demand · {nd} products</b>Added 2 Dec. Selling now on Meta ads or TikTok Shop, with the numbers the trackers publish. Not new: others already sell them.</li>
 <li><b>Custom niche base · {nn} products</b>Added 25 Nov. Listed this week or in the last 2 to 3 weeks, and the same item can be re-themed for a passionate group.</li>
 <li><b>Fresh wave · {nw} products</b>Several sellers listed the same product in the last weeks. The best sign we have that a product is new.</li>
 <li><b>Very new, no proof yet · {ne} products</b>Listed in the weeks before 14 Nov with almost no orders. Earliest, and the least proven.</li>
@@ -736,9 +832,9 @@ footer{{color:var(--muted);font-size:13px;max-width:86ch}}
 <li><b>Already known · {nk} products</b>Older listings or already in US stores. Kept from the first board; expect competition.</li>
 </ul>
 <section class="bets"><h2 class="bh">Top 15 for women 35+ on Facebook, no Christmas products</h2><ol>{''.join(f'<li><b>{e(n)}</b><em>{e(ni)}</em><span>{e(t)}</span></li>' for n,ni,t in BETS)}</ol><p class="bn">Every pick is aimed at women aged 35 and over, who buy the most: for their pets, their home, in memory of someone, and as gifts. None of the fifteen is a Christmas or holiday product, so all of them can run all year. Ranked the way our playbooks rank a product: a strong feeling, something you can see without sound, a group that cares, and new on AliExpress by listing number and order count. Higher prices are included where the product can carry them. Nothing here has our own sales numbers yet, so every line is a bet. Each of these 15 cards also has a box with the principle behind the product, new products we could invent on it, and who to run them for. Those are ideas and need a supplier who can really make them.</p></section>
-<p class="note"><b>Not verified yet:</b> shipping cost and delivery days to the US, and dollars per 1M views. AliExpress shows no listing date, so how new a product is comes from its listing number and its order count. Prices, orders and ratings were read from AliExpress search pages on 13, 14, 25 and 26 Nov 2026. Listing numbers grow by about 5 million a day, so a number above 32568134650… means listed in the week of 25 Nov. Christmas items must reach buyers before Dec 25, so the selling window closes in early December; the Valentine and non-seasonal items are there for what comes after.</p>
+<p class="note"><b>Not verified yet:</b> shipping cost and delivery days to the US, and dollars per 1M views. AliExpress shows no listing date, so how new a product is comes from its listing number and its order count. Prices, orders and ratings were read from AliExpress search pages on 13, 14, 25 and 26 Nov and 2 Dec 2026. Demand figures for Meta ads and TikTok Shop come from public tracker pages (EachSpy, FastMoss), not from our own data, and none of them states the buyers' age. Listing numbers grow by about 5 million a day, so a number above 32568134650… means listed in the week of 25 Nov. Christmas items must reach buyers before Dec 25, so the selling window closes in early December; the Valentine and non-seasonal items are there for what comes after.</p>
 <div class="chips" role="group" aria-label="Filter products">
-<button id="f-all" data-f="" aria-pressed="true">All {N}</button><button id="f-niche" data-f="niche" aria-pressed="false">Custom niche</button><button id="f-wave" data-f="wave" aria-pressed="false">Fresh wave</button><button id="f-early" data-f="early" aria-pressed="false">Very new</button><button id="f-single" data-f="single" aria-pressed="false">Fresh, one seller</button><button id="f-known" data-f="known" aria-pressed="false">Already known</button><button id="f-nox" data-f="nox" aria-pressed="false">Not Christmas</button><button id="f-xmas" data-f="xmas" aria-pressed="false">Christmas</button><button id="f-pets" data-f="pets" aria-pressed="false">Pets</button><button id="f-val" data-f="val" aria-pressed="false">Valentine</button>
+<button id="f-all" data-f="" aria-pressed="true">All {N}</button><button id="f-demand" data-f="demand" aria-pressed="false">Proven demand</button><button id="f-niche" data-f="niche" aria-pressed="false">Custom niche</button><button id="f-wave" data-f="wave" aria-pressed="false">Fresh wave</button><button id="f-early" data-f="early" aria-pressed="false">Very new</button><button id="f-single" data-f="single" aria-pressed="false">Fresh, one seller</button><button id="f-known" data-f="known" aria-pressed="false">Already known</button><button id="f-nox" data-f="nox" aria-pressed="false">Not Christmas</button><button id="f-xmas" data-f="xmas" aria-pressed="false">Christmas</button><button id="f-pets" data-f="pets" aria-pressed="false">Pets</button><button id="f-val" data-f="val" aria-pressed="false">Valentine</button>
 </div>
 <div class="board">{''.join(cards)}</div>
 <footer>Score is the sum of five 0 to 10 marks: emotion in 3 seconds, can be exaggerated, filmable reaction, clear without sound, comments and shares. Exaggeration applies to the scene and the reaction, never to what the product does. Photos are the suppliers' own listing photos.</footer>
